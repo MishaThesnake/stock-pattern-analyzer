@@ -1,0 +1,5 @@
+test,n,R,lo90,hi90,p0
+all T5 trades,225,0.1739,0.0493,0.3058,0.011
+growth numbers filed before the entry,104,0.1777,0.0057,0.3703,0.0452
+filed AFTER the entry (the test already used them),121,0.1707,0.0231,0.3247,0.028
+rule run again with only the signals whose numbers were filed in time,104,0.1777,0.0057,0.3703,0.0452

@@ -1,0 +1,137 @@
+strategy,regime,period,configs,trades_each,win,avgR,lo90,hi90,before_costs
+Breakout and retest,between,2005-2016,480,58,22.199,-0.207,-0.339,-0.076,-0.117
+Breakout and retest,between,2017-2026,480,42,22.821,-0.188,-0.32,-0.044,-0.086
+Breakout and retest,range (ADX<20),2005-2016,480,115,22.56,-0.163,-0.273,-0.044,-0.067
+Breakout and retest,range (ADX<20),2017-2026,480,105,23.261,-0.112,-0.227,0.017,-0.005
+Breakout and retest,trend (ADX>25),2005-2016,480,87,20.802,-0.236,-0.348,-0.128,-0.158
+Breakout and retest,trend (ADX>25),2017-2026,480,86,21.904,-0.2,-0.311,-0.086,-0.096
+Mean reversion,between,2005-2016,292,128,40.419,-0.069,-0.124,-0.014,-0.005
+Mean reversion,between,2017-2026,296,92,40.509,-0.066,-0.134,0.007,0.011
+Mean reversion,range (ADX<20),2005-2016,364,207,37.455,-0.148,-0.185,-0.106,-0.084
+Mean reversion,range (ADX<20),2017-2026,356,170,38.92,-0.109,-0.158,-0.061,-0.029
+Mean reversion,trend (ADX>25),2005-2016,304,232,40.191,-0.074,-0.119,-0.029,-0.018
+Mean reversion,trend (ADX>25),2017-2026,300,202,39.976,-0.09,-0.128,-0.05,-0.024
+Momentum pullback,between,2005-2016,303,77,23.616,-0.235,-0.339,-0.123,-0.154
+Momentum pullback,between,2017-2026,303,52,28.055,-0.028,-0.177,0.135,0.08
+Momentum pullback,range (ADX<20),2005-2016,303,122,26.726,-0.054,-0.165,0.065,0.035
+Momentum pullback,range (ADX<20),2017-2026,303,89,27.452,-0.048,-0.16,0.068,0.049
+Momentum pullback,trend (ADX>25),2005-2016,308,136,25.444,-0.112,-0.214,-0.007,-0.038
+Momentum pullback,trend (ADX>25),2017-2026,308,121,26.909,-0.084,-0.184,0.008,0.017
+Trend pullback,between,2005-2016,258,59,25.612,-0.19,-0.311,-0.05,-0.111
+Trend pullback,between,2017-2026,258,51,25.291,-0.248,-0.389,-0.109,-0.153
+Trend pullback,range (ADX<20),2005-2016,258,126,27.831,-0.075,-0.202,0.065,0.01
+Trend pullback,range (ADX<20),2017-2026,258,99,30.977,-0.001,-0.131,0.122,0.092
+Trend pullback,trend (ADX>25),2005-2016,258,115,27.993,-0.086,-0.211,0.046,-0.013
+Trend pullback,trend (ADX>25),2017-2026,258,107,27.649,-0.108,-0.224,0.015,-0.004
+Breakout and retest,high volatility,2005-2016,480,101,23.13,-0.133,-0.253,-0.02,-0.057
+Breakout and retest,high volatility,2017-2026,480,88,22.549,-0.153,-0.275,-0.019,-0.069
+Breakout and retest,low volatility,2005-2016,480,142,21.16,-0.232,-0.324,-0.137,-0.134
+Breakout and retest,low volatility,2017-2026,480,146,22.761,-0.161,-0.261,-0.048,-0.044
+Mean reversion,high volatility,2005-2016,368,210,38.817,-0.107,-0.145,-0.071,-0.057
+Mean reversion,high volatility,2017-2026,352,168,41.411,-0.047,-0.09,-0.002,0.013
+Mean reversion,low volatility,2005-2016,364,259,39.447,-0.099,-0.137,-0.062,-0.029
+Mean reversion,low volatility,2017-2026,360,248,38.471,-0.124,-0.165,-0.081,-0.041
+Momentum pullback,high volatility,2005-2016,308,150,25.493,-0.127,-0.231,-0.025,-0.06
+Momentum pullback,high volatility,2017-2026,308,116,25.634,-0.126,-0.23,-0.014,-0.04
+Momentum pullback,low volatility,2005-2016,308,160,25.785,-0.102,-0.199,0.001,-0.006
+Momentum pullback,low volatility,2017-2026,308,144,28.677,-0.008,-0.112,0.101,0.105
+Trend pullback,high volatility,2005-2016,258,133,30.549,0.01,-0.122,0.144,0.081
+Trend pullback,high volatility,2017-2026,258,109,27.725,-0.096,-0.204,0.028,-0.005
+Trend pullback,low volatility,2005-2016,258,147,24.637,-0.201,-0.309,-0.09,-0.112
+Trend pullback,low volatility,2017-2026,258,149,29.001,-0.094,-0.205,0.021,0.009
+Breakout and retest,against 200-day trend,2005-2016,480,109,18.048,-0.361,-0.448,-0.275,-0.283
+Breakout and retest,against 200-day trend,2017-2026,480,105,19.516,-0.299,-0.409,-0.181,-0.198
+Breakout and retest,with 200-day trend,2005-2016,480,139,24.903,-0.067,-0.173,0.04,0.031
+Breakout and retest,with 200-day trend,2017-2026,480,128,25.28,-0.042,-0.148,0.068,0.066
+Mean reversion,against 200-day trend,2005-2016,368,276,37.465,-0.142,-0.185,-0.099,-0.081
+Mean reversion,against 200-day trend,2017-2026,364,244,38.907,-0.11,-0.149,-0.07,-0.035
+Mean reversion,with 200-day trend,2005-2016,364,200,41.642,-0.045,-0.085,-0.002,0.017
+Mean reversion,with 200-day trend,2017-2026,352,169,40.737,-0.068,-0.129,-0.016,0.003
+Momentum pullback,against 200-day trend,2005-2016,308,121,22.933,-0.235,-0.325,-0.141,-0.162
+Momentum pullback,against 200-day trend,2017-2026,308,105,25.932,-0.101,-0.224,0.042,0.001
+Momentum pullback,with 200-day trend,2005-2016,308,196,27.021,-0.051,-0.155,0.053,0.036
+Momentum pullback,with 200-day trend,2017-2026,308,155,28.256,-0.034,-0.133,0.058,0.067
+Trend pullback,against 200-day trend,2005-2016,258,76,26.865,-0.117,-0.268,0.031,-0.037
+Trend pullback,against 200-day trend,2017-2026,258,76,28.301,-0.112,-0.255,0.035,-0.015
+Trend pullback,with 200-day trend,2005-2016,258,208,27.884,-0.089,-0.19,0.011,-0.009
+Trend pullback,with 200-day trend,2017-2026,258,182,28.528,-0.087,-0.192,0.023,0.011
+Breakout and retest,long,2005-2016,480,130,22.176,-0.206,-0.299,-0.112,-0.108
+Breakout and retest,long,2017-2026,480,120,24.113,-0.079,-0.195,0.047,0.04
+Breakout and retest,short,2005-2016,480,130,21.607,-0.188,-0.299,-0.086,-0.109
+Breakout and retest,short,2017-2026,480,114,21.18,-0.241,-0.353,-0.121,-0.151
+Mean reversion,long,2005-2016,348,263,39.219,-0.104,-0.145,-0.067,-0.044
+Mean reversion,long,2017-2026,360,194,40.762,-0.075,-0.125,-0.026,-0.001
+Mean reversion,short,2005-2016,376,243,39.009,-0.103,-0.143,-0.067,-0.041
+Mean reversion,short,2017-2026,364,216,38.651,-0.109,-0.151,-0.069,-0.036
+Momentum pullback,long,2005-2016,308,166,24.854,-0.156,-0.24,-0.061,-0.065
+Momentum pullback,long,2017-2026,308,138,30.013,0.039,-0.065,0.149,0.156
+Momentum pullback,short,2005-2016,308,167,26.125,-0.082,-0.192,0.032,-0.011
+Momentum pullback,short,2017-2026,308,121,24.243,-0.175,-0.277,-0.056,-0.092
+Trend pullback,long,2005-2016,258,154,28.342,-0.065,-0.185,0.058,0.022
+Trend pullback,long,2017-2026,258,138,30.363,-0.011,-0.126,0.1,0.096
+Trend pullback,short,2005-2016,258,147,26.533,-0.14,-0.258,-0.019,-0.069
+Trend pullback,short,2017-2026,258,120,26.273,-0.191,-0.311,-0.075,-0.104
+Breakout and retest,EURUSD long,2005-2016,479,38,23.658,-0.154,-0.353,0.029,-0.041
+Breakout and retest,EURUSD long,2017-2026,474,33,16.909,-0.439,-0.596,-0.258,-0.311
+Breakout and retest,EURUSD short,2005-2016,480,32,22.063,-0.081,-0.31,0.159,-0.045
+Breakout and retest,EURUSD short,2017-2026,474,32,22.968,-0.136,-0.316,0.063,-0.09
+Breakout and retest,GBPUSD long,2005-2016,480,37,18.466,-0.376,-0.503,-0.241,-0.292
+Breakout and retest,GBPUSD long,2017-2026,474,32,23.953,-0.089,-0.284,0.114,0.003
+Breakout and retest,GBPUSD short,2005-2016,480,38,24.347,-0.087,-0.266,0.106,-0.012
+Breakout and retest,GBPUSD short,2017-2026,480,33,21.172,-0.187,-0.39,0.033,-0.113
+Breakout and retest,USDJPY long,2005-2016,480,30,23.45,-0.093,-0.271,0.1,-0.049
+Breakout and retest,USDJPY long,2017-2026,480,29,25.182,0.017,-0.204,0.257,0.068
+Breakout and retest,USDJPY short,2005-2016,480,37,21.271,-0.256,-0.461,-0.045,-0.13
+Breakout and retest,USDJPY short,2017-2026,480,28,21.372,-0.322,-0.494,-0.146,-0.163
+Breakout and retest,XAUUSD long,2005-2016,480,25,23.894,-0.171,-0.367,0.031,-0.008
+Breakout and retest,XAUUSD long,2017-2026,480,26,32.256,0.28,0.011,0.565,0.498
+Breakout and retest,XAUUSD short,2005-2016,480,23,16.864,-0.401,-0.557,-0.244,-0.331
+Breakout and retest,XAUUSD short,2017-2026,480,22,18.361,-0.367,-0.527,-0.204,-0.278
+Mean reversion,EURUSD long,2005-2016,320,74,38.539,-0.118,-0.193,-0.039,-0.051
+Mean reversion,EURUSD long,2017-2026,330,56,39.089,-0.124,-0.209,-0.031,-0.031
+Mean reversion,EURUSD short,2005-2016,348,67,40.099,-0.045,-0.119,0.035,-0.008
+Mean reversion,EURUSD short,2017-2026,320,58,40.335,-0.05,-0.135,0.028,-0.007
+Mean reversion,GBPUSD long,2005-2016,320,76,38.599,-0.103,-0.169,-0.03,-0.046
+Mean reversion,GBPUSD long,2017-2026,332,54,40.6,-0.066,-0.151,0.02,-0.005
+Mean reversion,GBPUSD short,2005-2016,344,65,41.501,-0.037,-0.112,0.038,0.022
+Mean reversion,GBPUSD short,2017-2026,332,56,40.703,-0.046,-0.124,0.032,0.013
+Mean reversion,USDJPY long,2005-2016,344,70,40.109,-0.078,-0.139,-0.017,-0.043
+Mean reversion,USDJPY long,2017-2026,324,57,40.304,-0.07,-0.157,0.019,-0.026
+Mean reversion,USDJPY short,2005-2016,352,67,38.977,-0.135,-0.207,-0.066,-0.042
+Mean reversion,USDJPY short,2017-2026,340,58,38.904,-0.131,-0.208,-0.047,-0.013
+Mean reversion,XAUUSD long,2005-2016,304,64,39.723,-0.119,-0.196,-0.03,-0.034
+Mean reversion,XAUUSD long,2017-2026,340,44,43.588,-0.033,-0.116,0.054,0.074
+Mean reversion,XAUUSD short,2005-2016,300,74,35.391,-0.198,-0.267,-0.114,-0.137
+Mean reversion,XAUUSD short,2017-2026,344,63,35.187,-0.195,-0.279,-0.109,-0.126
+Momentum pullback,EURUSD long,2005-2016,308,42,22.798,-0.242,-0.393,-0.09,-0.138
+Momentum pullback,EURUSD long,2017-2026,308,33,23.608,-0.245,-0.415,-0.078,-0.107
+Momentum pullback,EURUSD short,2005-2016,308,45,25.87,-0.044,-0.232,0.144,-0.015
+Momentum pullback,EURUSD short,2017-2026,290,35,25.79,-0.086,-0.284,0.103,-0.05
+Momentum pullback,GBPUSD long,2005-2016,308,39,21.875,-0.274,-0.42,-0.121,-0.203
+Momentum pullback,GBPUSD long,2017-2026,308,32,29.251,-0.011,-0.215,0.185,0.075
+Momentum pullback,GBPUSD short,2005-2016,308,45,26.684,-0.069,-0.252,0.11,-0.002
+Momentum pullback,GBPUSD short,2017-2026,308,33,26.826,-0.065,-0.247,0.114,0.006
+Momentum pullback,USDJPY long,2005-2016,308,42,27.302,-0.037,-0.22,0.161,-0.006
+Momentum pullback,USDJPY long,2017-2026,308,36,30.61,0.106,-0.09,0.303,0.144
+Momentum pullback,USDJPY short,2005-2016,308,38,24.776,-0.2,-0.379,-0.019,-0.073
+Momentum pullback,USDJPY short,2017-2026,308,26,23.523,-0.259,-0.439,-0.054,-0.101
+Momentum pullback,XAUUSD long,2005-2016,308,43,27.151,-0.08,-0.265,0.102,0.071
+Momentum pullback,XAUUSD long,2017-2026,308,38,35.665,0.264,0.046,0.478,0.466
+Momentum pullback,XAUUSD short,2005-2016,308,38,27.108,-0.026,-0.227,0.17,0.046
+Momentum pullback,XAUUSD short,2017-2026,296,31,20.389,-0.316,-0.492,-0.154,-0.237
+Trend pullback,EURUSD long,2005-2016,258,43,30.13,0.059,-0.182,0.34,0.166
+Trend pullback,EURUSD long,2017-2026,248,36,30.494,-0.058,-0.28,0.189,0.088
+Trend pullback,EURUSD short,2005-2016,254,38,25.93,-0.09,-0.288,0.125,-0.063
+Trend pullback,EURUSD short,2017-2026,258,32,24.128,-0.294,-0.454,-0.129,-0.258
+Trend pullback,GBPUSD long,2005-2016,254,40,24.171,-0.264,-0.435,-0.091,-0.19
+Trend pullback,GBPUSD long,2017-2026,258,32,26.871,-0.147,-0.332,0.063,-0.068
+Trend pullback,GBPUSD short,2005-2016,247,42,29.282,-0.032,-0.254,0.204,0.03
+Trend pullback,GBPUSD short,2017-2026,258,36,28.849,-0.042,-0.267,0.199,0.028
+Trend pullback,USDJPY long,2005-2016,257,35,29.619,0.03,-0.221,0.299,0.067
+Trend pullback,USDJPY long,2017-2026,258,34,33.647,0.124,-0.066,0.318,0.165
+Trend pullback,USDJPY short,2005-2016,258,42,26.447,-0.209,-0.393,-0.021,-0.088
+Trend pullback,USDJPY short,2017-2026,244,27,25.446,-0.259,-0.482,-0.025,-0.095
+Trend pullback,XAUUSD long,2005-2016,256,37,29.548,-0.085,-0.263,0.118,0.04
+Trend pullback,XAUUSD long,2017-2026,240,40,30.261,0.026,-0.233,0.294,0.182
+Trend pullback,XAUUSD short,2005-2016,258,26,23.341,-0.266,-0.427,-0.074,-0.195
+Trend pullback,XAUUSD short,2017-2026,216,32,26.231,-0.199,-0.427,0.044,-0.103

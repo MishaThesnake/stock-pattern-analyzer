@@ -1,0 +1,7 @@
+id,cls,mine,mine_R,builder,builder_R,same_entry,same_result,only_mine,only_builder
+A1,stock,601,0.081,601,0.081,601,601,0,0
+A2,metal,125,0.4879,125,0.4879,125,125,0,0
+B1,metal,304,0.1251,304,0.1244,302,302,2,2
+B1 text only,metal,418,0.0611,304,0.1244,240,73,178,64
+T3,stock,224,0.3147,224,0.3147,224,224,0,0
+T4,stock,866,0.1284,866,0.1284,866,866,0,0

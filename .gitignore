@@ -1,0 +1,11 @@
+.env
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+*.db
+mt5/levels/
+*.ex5
+mt5/*.log
+research/**/*.pkl
+research/audit/*.parquet

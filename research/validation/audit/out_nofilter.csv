@@ -1,0 +1,7 @@
+id,test,n,R,lo90,hi90,p0
+A1,"without the ""price above 5"" rule (it uses prices adjusted later)",618,0.079,0.0184,0.1416,0.0202
+T1,"without the ""price above 5"" rule (it uses prices adjusted later)",1260,0.0963,0.0333,0.1609,0.007
+T2,"without the ""price above 5"" rule (it uses prices adjusted later)",888,0.2023,0.0842,0.3249,0.0018
+T3,"without the ""price above 5"" rule (it uses prices adjusted later)",238,0.3727,0.1544,0.605,0.0038
+T4,"without the ""price above 5"" rule (it uses prices adjusted later)",869,0.1293,0.0483,0.213,0.0058
+T5,"without the ""price above 5"" rule (it uses prices adjusted later)",231,0.1922,0.0649,0.3258,0.0042

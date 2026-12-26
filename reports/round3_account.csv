@@ -1,0 +1,13 @@
+set,cap,daily,signals_a_month,taken_a_month,avg_R,passed,failed,pct_a_year
+four,4,5%,11.0,2.3,0.22,76,19,6.8
+four,4,3%,11.0,2.3,0.22,45,53,6.8
+four,8,5%,11.0,4.7,0.22,32,68,12.7
+four,8,3%,11.0,4.7,0.22,2,98,12.7
+four + G2,4,5%,11.8,2.6,0.217,73,26,6.8
+four + G2,4,3%,11.8,2.6,0.217,46,54,6.8
+four + G2,8,5%,11.8,5.2,0.217,39,61,12.1
+four + G2,8,3%,11.8,5.2,0.217,2,98,12.1
+four + any growth (hindsight),4,5%,13.7,3.1,0.205,81,14,7.6
+four + any growth (hindsight),4,3%,13.7,3.1,0.205,52,48,7.6
+four + any growth (hindsight),8,5%,13.7,6.0,0.205,34,66,17.2
+four + any growth (hindsight),8,3%,13.7,6.0,0.205,4,96,17.2

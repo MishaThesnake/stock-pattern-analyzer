@@ -1,0 +1,26 @@
+                                                                 test   n     R  lo90  hi90    p0
+                                                        all T5 trades 225 0.174 0.049 0.306 0.011
+                                growth numbers filed before the entry 104 0.178 0.006 0.370 0.045
+                   filed AFTER the entry (the test already used them) 121 0.171 0.023 0.325 0.028
+rule run again with only the signals whose numbers were filed in time 104 0.178 0.006 0.370 0.045
+
+Two price sources in one panel: close in us_all / close in the second source
+   KO [('2010-06', 0.616), ('2015-06', 0.713), ('2020-06', 0.839), ('2026-03', 1.0)]
+   XOM [('2010-06', 0.551), ('2015-06', 0.63), ('2020-06', 0.777), ('2026-03', 1.0)]
+   MSFT [('2010-06', 0.753), ('2015-06', 0.862), ('2020-06', 0.953), ('2026-03', 1.0)]
+   JNJ [('2010-06', 0.632), ('2015-06', 0.743), ('2020-06', 0.851), ('2026-03', 1.0)]
+   T [('2010-06', 0.326), ('2015-06', 0.468), ('2020-06', 0.674), ('2026-03', 1.0)]
+   members from the second source (price without dividends), share of member days: 0.052
+
+Trades a paper test needs (80% chance to see an average above zero at 95%), if the tested average is the true one
+id   cls    R   sd  trades_a_year  trades_needed  years_needed  trades_in_12_weeks
+A1 stock 0.08 0.67          28.38         741.93         26.14                6.53
+A2 metal 0.49 2.56           5.95         253.48         42.63                1.37
+B1 metal 0.12 1.10          14.14         692.49         48.96                3.25
+T1 stock 0.09 0.74          59.99        1402.01         23.37               13.80
+T2 stock 0.17 1.75          42.04         874.81         20.81                9.67
+T3 stock 0.31 1.97          10.73         304.24         28.36                2.47
+T4 stock 0.13 1.16          41.19         791.04         19.21                9.47
+T5 stock 0.17 0.99          14.39         268.12         18.63                3.31
+
+FTMO long swap, % a night (point = 0.01; silver 0.001): {'XAUUSD': np.float64(0.0233), 'XAGUSD': np.float64(0.0282), 'XPTUSD': np.float64(0.0327)}

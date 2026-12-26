@@ -1,0 +1,10 @@
+tickers 514 2010-01-04 00:00:00 2026-12-18 00:00:00
+MARA days 14 shared 0 not in the second file
+PLUG days 13 shared 0 not in the second file
+LXRX days 17 shared 0 not in the second file
+TMDX days 17 shared 0 not in the second file
+CRDO days 17 shared 0 not in the second file
+PENN days 16 shared 0 not in the second file
+SYM days 15 shared 0 not in the second file
+TGTX days 17 shared 0 not in the second file
+VKTX days 18 shared 0 not in the second file

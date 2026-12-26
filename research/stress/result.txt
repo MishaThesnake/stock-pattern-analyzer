@@ -1,0 +1,27 @@
+RSI2: n 681 R +0.115 | M2 random -0.013 beats 100.0% | M3 walk +0.070, good years 59% | M4 {'51-200': 0.061, '201-500': 0.027} | M5 scrambled +0.005 beats 100.0% | M6 noise median +0.111, above 0 100% | M7 messy median +0.092, above 0 100% | M8 100% | M9 +0.061 to +0.168 | M10 7/7 [0.153, 0.082, 0.101, 0.207, 0.009, 0.092, 0.144]
+DIP: n 1260 R +0.089 | M2 random -0.015 beats 100.0% | M3 walk +0.086, good years 62% | M4 {'51-200': 0.082, '201-500': 0.085} | M5 scrambled +0.007 beats 100.0% | M6 noise median +0.084, above 0 100% | M7 messy median +0.059, above 0 100% | M8 96% | M9 +0.027 to +0.151 | M10 6/7 [0.137, 0.07, -0.006, 0.126, 0.042, 0.109, 0.161]
+DOWN3: n 1947 R +0.045 | M2 random -0.009 beats 100.0% | M3 walk +0.045, good years 62% | M4 {'51-200': 0.009, '201-500': 0.003} | M5 scrambled -0.010 beats 100.0% | M6 noise median +0.040, above 0 100% | M7 messy median +0.023, above 0 100% | M8 100% | M9 +0.015 to +0.074 | M10 6/7 [0.071, 0.1, 0.044, 0.059, -0.058, 0.022, 0.08]
+GAP: n 224 R +0.315 | M2 random +0.045 beats 99.5% | M3 walk +0.438, good years 81% | M4 {'51-200': -0.056, '201-500': 0.137} | M5 scrambled +0.088 beats 92.0% | M6 noise median +0.315, above 0 100% | M7 messy median +0.306, above 0 100% | M8 100% | M9 +0.076 to +0.552 | M10 5/7 [0.207, 0.146, 0.829, -0.146, 0.388, -0.154, 0.753]
+STOCH: n 1818 R +0.119 | M2 random +0.066 beats 100.0% | M3 walk +0.146, good years 81% | M4 {'51-200': 0.025, '201-500': 0.078} | M5 scrambled +0.051 beats 98.5% | M6 noise median +0.114, above 0 100% | M7 messy median +0.100, above 0 100% | M8 100% | M9 +0.053 to +0.186 | M10 7/7 [0.087, 0.147, 0.12, 0.048, 0.168, 0.147, 0.138]
+         M2    M3     M4     M5    M6    M7    M8    M9   M10  total
+rule                                                                
+RSI2   True  True   True   True  True  True  True  True  True      9
+DIP    True  True   True   True  True  True  True  True  True      9
+DOWN3  True  True   True   True  True  True  True  True  True      9
+GAP    True  True  False  False  True  True  True  True  True      7
+STOCH  True  True   True   True  True  True  True  True  True      9
+made-up R {0: {'R': 0.019, 'lo': -0.018, 'hi': 0.057, 'n': 1546.867}, 1: {'R': 0.124, 'lo': 0.064, 'hi': 0.195, 'n': 1511.3}}
+     fakes caught  real passed  accuracy
+M2           90.0        100.0      95.0
+M3           43.0         97.0      70.0
+M4           77.0        100.0      88.0
+M5          100.0        100.0     100.0
+M6           30.0        100.0      65.0
+M7           83.0        100.0      92.0
+M8           27.0        100.0      63.0
+M9           93.0        100.0      97.0
+M10          53.0        100.0      77.0
+marks passed, fakes [0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 7, 8] real [8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+['M2', 'M5'] all: fakes caught 100 real passed 100
+['M2', 'M5', 'M9'] all: fakes caught 100 real passed 100
+['M2', 'M3', 'M4', 'M5', 'M6', 'M7', 'M8', 'M9', 'M10'] all: fakes caught 100 real passed 97

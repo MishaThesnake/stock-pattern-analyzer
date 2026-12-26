@@ -1,0 +1,16 @@
+group,strategy,trades,win,avgR,lo90,hi90,half1,half2,avgR_2x,pct_yr,maxdd,pct_yr_after_mid2022,on_todays_FTMO_coins,on_the_rest,n_rest
+today's FTMO coins (hindsight),Bollinger breakout,1298,32.9,0.52,0.15,0.9,0.73,0.42,0.39,14.04,-29.48,3.35,,,
+today's FTMO coins (hindsight),MACD cross above 200-day,1015,29.36,0.23,0.02,0.46,0.45,0.08,0.15,9.81,-23.51,4.31,,,
+today's FTMO coins (hindsight),OURS (7 rules),318,30.82,0.55,0.11,0.98,0.76,0.3,0.43,5.82,-24.32,0.59,,,
+today's FTMO coins (hindsight),Turtle 20-day breakout,1029,28.47,0.82,0.32,1.34,1.67,0.45,0.57,20.19,-34.18,6.31,,,
+today's FTMO coins (hindsight),Turtle 55-day breakout,538,23.61,1.21,0.43,2.02,2.92,0.3,0.81,20.51,-53.08,2.07,,,
+top 30 by last 20 days volume,Bollinger breakout,1153,32.61,0.28,0.07,0.5,0.39,0.19,0.16,9.64,-22.22,2.91,0.45,0.04,468.0
+top 30 by last 20 days volume,MACD cross above 200-day,1160,29.66,0.15,-0.0,0.34,0.33,0.02,0.08,10.1,-25.15,3.31,0.31,-0.04,529.0
+top 30 by last 20 days volume,OURS (7 rules),426,26.29,0.25,-0.05,0.57,0.38,0.09,0.14,4.32,-29.56,-0.37,0.46,0.01,196.0
+top 30 by last 20 days volume,Turtle 20-day breakout,896,28.57,0.48,0.12,0.88,0.93,0.17,0.25,12.04,-33.54,1.18,0.89,-0.1,368.0
+top 30 by last 20 days volume,Turtle 55-day breakout,581,19.28,0.37,-0.12,0.94,0.97,-0.07,0.07,10.33,-54.18,-0.87,1.09,-0.45,270.0
+top 30 by last year volume,Bollinger breakout,1469,33.63,0.34,0.1,0.59,0.44,0.27,0.22,10.12,-26.51,3.21,0.45,0.21,696.0
+top 30 by last year volume,MACD cross above 200-day,1209,30.52,0.22,0.02,0.44,0.39,0.08,0.15,9.55,-25.2,2.68,0.33,0.1,555.0
+top 30 by last year volume,OURS (7 rules),405,26.67,0.31,-0.07,0.68,0.45,0.13,0.2,3.24,-25.14,-1.83,0.47,0.09,168.0
+top 30 by last year volume,Turtle 20-day breakout,1126,29.84,0.67,0.22,1.13,1.29,0.26,0.44,17.01,-39.1,6.35,0.9,0.41,531.0
+top 30 by last year volume,Turtle 55-day breakout,631,22.5,1.09,0.25,2.03,2.22,0.17,0.73,11.7,-50.51,3.79,1.14,1.04,307.0

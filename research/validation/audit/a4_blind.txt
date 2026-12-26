@@ -1,0 +1,7 @@
+names that were ever in the 50: 180
+{'id': 'A1', 'cls': 'stock', 'mine': 601, 'mine_R': np.float64(0.08098372946933252), 'builder': 601, 'builder_R': np.float64(0.08098372946933252), 'same_entry': 601, 'same_result': 601, 'only_mine': 0, 'only_builder': 0}
+{'id': 'A2', 'cls': 'metal', 'mine': 125, 'mine_R': np.float64(0.4879384687048633), 'builder': 125, 'builder_R': np.float64(0.48793846870486335), 'same_entry': 125, 'same_result': 125, 'only_mine': 0, 'only_builder': 0}
+{'id': 'B1', 'cls': 'metal', 'mine': 304, 'mine_R': np.float64(0.125127192921411), 'builder': 304, 'builder_R': np.float64(0.12439037999325714), 'same_entry': 302, 'same_result': 302, 'only_mine': 2, 'only_builder': 2}
+{'id': 'B1 text only', 'cls': 'metal', 'mine': 418, 'mine_R': np.float64(0.06112379985407282), 'builder': 304, 'builder_R': np.float64(0.12439037999325714), 'same_entry': 240, 'same_result': 73, 'only_mine': 178, 'only_builder': 64}
+{'id': 'T3', 'cls': 'stock', 'mine': 224, 'mine_R': np.float64(0.3146513890576654), 'builder': 224, 'builder_R': np.float64(0.3146513890576653), 'same_entry': 224, 'same_result': 224, 'only_mine': 0, 'only_builder': 0}
+{'id': 'T4', 'cls': 'stock', 'mine': 866, 'mine_R': np.float64(0.1284436673563815), 'builder': 866, 'builder_R': np.float64(0.12844366735638152), 'same_entry': 866, 'same_result': 866, 'only_mine': 0, 'only_builder': 0}

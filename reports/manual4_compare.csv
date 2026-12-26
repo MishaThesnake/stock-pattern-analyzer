@@ -1,0 +1,43 @@
+strategy,entry,versus,period,better_by,lo90,hi90
+Trend pullback,rejection candle,BASELINE breakout,2005-2026,-0.099,-0.184,-0.012
+Trend pullback,rejection candle,BASELINE breakout,2005-2016,-0.047,-0.159,0.068
+Trend pullback,rejection candle,BASELINE breakout,2017-2026,-0.157,-0.298,-0.016
+Trend pullback,structure break,BASELINE breakout,2005-2026,-0.087,-0.157,-0.017
+Trend pullback,structure break,BASELINE breakout,2005-2016,-0.089,-0.187,0.009
+Trend pullback,structure break,BASELINE breakout,2017-2026,-0.084,-0.2,0.03
+Trend pullback,retest of break,BASELINE breakout,2005-2026,-0.13,-0.21,-0.051
+Trend pullback,retest of break,BASELINE breakout,2005-2016,-0.157,-0.266,-0.048
+Trend pullback,retest of break,BASELINE breakout,2017-2026,-0.097,-0.223,0.025
+Breakout and retest,close beyond,intrabar break,2005-2026,0.209,0.173,0.246
+Breakout and retest,close beyond,intrabar break,2005-2016,0.189,0.146,0.233
+Breakout and retest,close beyond,intrabar break,2017-2026,0.232,0.176,0.287
+Breakout and retest,strong close,close beyond,2005-2026,0.034,0.001,0.066
+Breakout and retest,strong close,close beyond,2005-2016,0.021,-0.024,0.065
+Breakout and retest,strong close,close beyond,2017-2026,0.049,0.001,0.097
+Breakout and retest,retest,close beyond,2005-2026,0.052,0.023,0.081
+Breakout and retest,retest,close beyond,2005-2016,0.041,0.0,0.081
+Breakout and retest,retest,close beyond,2017-2026,0.065,0.02,0.109
+Breakout and retest,retest + candle,retest,2005-2026,-0.06,-0.104,-0.013
+Breakout and retest,retest + candle,retest,2005-2016,-0.065,-0.126,-0.002
+Breakout and retest,retest + candle,retest,2017-2026,-0.053,-0.12,0.018
+Mean reversion,back inside,at extension,2005-2026,0.012,-0.006,0.032
+Mean reversion,back inside,at extension,2005-2016,-0.004,-0.031,0.022
+Mean reversion,back inside,at extension,2017-2026,0.033,0.004,0.062
+Mean reversion,rejection candle,at extension,2005-2026,-0.009,-0.041,0.023
+Mean reversion,rejection candle,at extension,2005-2016,-0.022,-0.065,0.021
+Mean reversion,rejection candle,at extension,2017-2026,0.007,-0.04,0.053
+Mean reversion,structure break,at extension,2005-2026,0.062,-0.005,0.129
+Mean reversion,structure break,at extension,2005-2016,0.037,-0.051,0.124
+Mean reversion,structure break,at extension,2017-2026,0.097,-0.008,0.198
+Momentum pullback,structure break,BASELINE impulse entry,2005-2026,-0.053,-0.119,0.009
+Momentum pullback,structure break,BASELINE impulse entry,2005-2016,-0.095,-0.174,-0.012
+Momentum pullback,structure break,BASELINE impulse entry,2017-2026,-0.0,-0.096,0.095
+Momentum pullback,retest of break,BASELINE impulse entry,2005-2026,-0.063,-0.135,0.009
+Momentum pullback,retest of break,BASELINE impulse entry,2005-2016,-0.122,-0.216,-0.026
+Momentum pullback,retest of break,BASELINE impulse entry,2017-2026,0.013,-0.093,0.121
+Momentum pullback,directional candle,BASELINE impulse entry,2005-2026,-0.058,-0.096,-0.02
+Momentum pullback,directional candle,BASELINE impulse entry,2005-2016,-0.093,-0.145,-0.039
+Momentum pullback,directional candle,BASELINE impulse entry,2017-2026,-0.013,-0.066,0.041
+Momentum pullback,small consolidation break,BASELINE impulse entry,2005-2026,-0.053,-0.114,0.007
+Momentum pullback,small consolidation break,BASELINE impulse entry,2005-2016,-0.093,-0.174,-0.012
+Momentum pullback,small consolidation break,BASELINE impulse entry,2017-2026,-0.004,-0.093,0.084

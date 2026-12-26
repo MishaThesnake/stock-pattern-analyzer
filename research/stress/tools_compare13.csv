@@ -1,0 +1,5 @@
+,ours,overfit,suite_boot,suite_flip,suite_t
+"A clustered, no edge",4.5,6.5,10.0,19.0,16.0
+"B independent, no edge",3.5,4.0,10.5,3.5,3.5
+D true edge 0.10R,84.0,87.0,81.0,96.0,96.0
+"C best of 40, no edge",1.0,0.0,,,4.5

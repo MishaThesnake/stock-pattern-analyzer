@@ -1,0 +1,25 @@
+LUK next open under his reading: mine 323 0.30286714342524834 his 323 0.30720742518296257 shared 323 same R 298 only mine 0 only his 0 ; differing exits {'time': 12, 'ema': 11, 'stop': 2}
+his LUK entry width<2% 51 net R 0.9855881021417175 sum 50.2649932092276
+his LUK 2-5% 215 net R 0.01624584325412025 sum 3.4928562996358536
+his LUK >5% 57 net R 0.347037487778904 sum 19.781136803397526
+LUK weekly sharpe 0.0386 std own grid 0.0205 std all 0.0857 DSR own 0.2512 DSR all 112 0.0
+LAW weekly sharpe -0.0129 std own grid 0.0598 std all 0.0857 DSR own 0.0 DSR all 112 0.0
+KULL weekly sharpe -0.0122 std own grid 0.1355 std all 0.0857 DSR own 0.0 DSR all 112 0.0
+PIVOT weekly sharpe -0.0475 std own grid 0.0341 std all 0.0857 DSR own 0.0 DSR all 112 0.0
+VCP weekly sharpe -0.0647 std own grid 0.0376 std all 0.0857 DSR own 0.0 DSR all 112 0.0
+KELL weekly sharpe -0.0753 std own grid 0.0353 std all 0.0857 DSR own 0.0 DSR all 112 0.0
+SHORT weekly sharpe -0.0459 std own grid 0.0153 std all 0.0857 DSR own 0.0059 DSR all 112 0.0
+LAW all fills 417 -0.061 portfolio strongest-first 405 -0.0536 random order -0.0544 +- 0.0022
+KULL all fills 4368 -0.0446 portfolio strongest-first 2328 -0.0162 random order -0.0319 +- 0.0113
+VCP all fills 16352 -0.0923 portfolio strongest-first 1916 -0.105 random order -0.0763 +- 0.0157
+LUK rule net 0.266 pool net -0.063 clustered null mean -0.028 sd 0.153 p 0.03875 | gross rule 0.347 gross pool 0.005 cost rule 0.081 cost pool 0.067
+LAW rule net -0.054 pool net -0.066 clustered null mean -0.025 sd 0.126 p 0.58875 | gross rule 0.072 gross pool 0.045 cost rule 0.125 cost pool 0.111
+KULL rule net -0.016 pool net -0.049 clustered null mean -0.035 sd 0.031 p 0.26625 | gross rule 0.029 gross pool -0.01 cost rule 0.046 cost pool 0.039
+PIVOT rule net -0.058 pool net -0.042 clustered null mean -0.05 sd 0.027 p 0.6175 | gross rule 0.03 gross pool 0.012 cost rule 0.088 cost pool 0.054
+VCP rule net -0.105 pool net -0.073 clustered null mean -0.073 sd 0.036 p 0.81 | gross rule 0.042 gross pool 0.064 cost rule 0.147 cost pool 0.137
+KELL rule net -0.078 pool net -0.033 clustered null mean -0.037 sd 0.031 p 0.92125 | gross rule 0.001 gross pool 0.037 cost rule 0.079 cost pool 0.07
+SHORT rule net -0.101 pool net -0.263 clustered null mean -0.181 sd 0.057 p 0.08875 | gross rule -0.048 gross pool -0.213 cost rule 0.053 cost pool 0.051
+AAPL split day: close [] volume before/after 20d median nan nan
+NVDA split day: close [122.37, 120.93, 120.82, 121.72, 120.85, 125.14] volume before/after 20d median 423614500.0 291419750.0
+TSLA split day: close [289.91, 296.45, 297.1, 296.07, 288.09, 284.82] volume before/after 20d median 82407000.0 55099050.0
+CMG split day: close [64.21, 63.87, 65.66, 65.86, 62.41, 62.65] volume before/after 20d median 16747500.0 17963600.0

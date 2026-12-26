@@ -1,0 +1,24 @@
+id,test,n,R,lo90,hi90,p0
+,"OANDA spans [('XAUUSD', '2006-03-20', '2026-12-10', 5370), ('XAGUSD', '2006-03-20', '2026-12-11', 5372), ('XPTUSD', '2005-01-04', '2026-12-10', 5653), ('XPDUSD', '2005-01-04', '2026-12-11', 5655)]",0,,,,
+A2,"Stooq, same start as OANDA (2007-03-20)",100,0.5483,0.0773,1.0426,0.0253
+A2,OANDA prices,102,0.3753,0.0069,0.7385,0.0455
+A2,"PALLADIUM (OANDA), never used",33,0.6333,0.0983,1.1768,0.0268
+B1,"Stooq, same start as OANDA (2007-03-20)",269,0.1524,0.0199,0.2827,0.0272
+B1,OANDA prices,274,0.1492,0.0296,0.2678,0.0228
+B1,"PALLADIUM (OANDA), never used",118,0.156,0.0031,0.3096,0.0472
+B1,M4 on Stooq,243,0.287,0.1019,0.4788,0.0072
+B1,M4 on OANDA,218,0.3,0.1077,0.4928,0.0048
+B1,M4 on palladium,89,0.1223,-0.1162,0.3671,0.2052
+B1,"M4 with parts at (1, 2, 3)",265,0.1776,0.0482,0.3052,0.0092
+B1,"M4 with parts at (1.5, 3, 4.5)",244,0.2563,0.0934,0.423,0.0082
+B1,"M4 with parts at (2, 3, 4)",246,0.2328,0.0625,0.4109,0.015
+B1,"M4 with parts at (2, 4, 8)",240,0.2623,0.0796,0.4491,0.0122
+B1,"M4 with parts at (3, 5, 7)",241,0.2439,0.0411,0.4506,0.0248
+B1,"M4 with parts at (3, 6, 9)",241,0.2615,0.0546,0.4724,0.0192
+B1,M4 XAUUSD,86,0.3593,0.0742,0.6338,0.016
+B1,M4 XAGUSD,80,0.2852,-0.0215,0.6089,0.0658
+B1,M4 XPTUSD,77,0.2081,-0.0531,0.4855,0.0905
+B1,M4 without its 10 best trades,233,0.1344,,,
+B1,"B1 M4: random entries in the same uptrend, same stop sizes and exits: average, and share at least as good",400,0.1184,,0.287,0.02
+A2,"A2: random entries in the same uptrend, same stop sizes and exits: average, and share at least as good",400,0.3231,,0.4879,0.1325
+B1,"B1: random entries in the same uptrend, same stop sizes and exits: average, and share at least as good",400,0.0837,,0.1244,0.29

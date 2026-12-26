@@ -1,0 +1,179 @@
+{
+ "stats": {
+  "FULL incl. stocks": {
+   "trades": 252,
+   "per_week": 2.03,
+   "win": 43.3,
+   "avgR": 0.054,
+   "pct_yr": 6.9,
+   "maxdd": -35.9
+  },
+  "FULL 2x costs": {
+   "trades": 252,
+   "per_week": 2.03,
+   "win": 42.1,
+   "avgR": -0.093,
+   "pct_yr": -8.4,
+   "maxdd": -43.9
+  },
+  "WORLD no stocks": {
+   "trades": 1612,
+   "per_week": 1.47,
+   "win": 34.9,
+   "avgR": -0.199,
+   "pct_yr": -10.7,
+   "maxdd": -93.4
+  },
+  "WORLD 2x costs": {
+   "trades": 1612,
+   "per_week": 1.47,
+   "win": 33.5,
+   "avgR": -0.357,
+   "pct_yr": -20.0,
+   "maxdd": -99.2
+  },
+  "WORLD 2006-2017": {
+   "trades": 380,
+   "per_week": 0.61,
+   "win": 36.1,
+   "avgR": -0.102,
+   "pct_yr": -3.8,
+   "maxdd": -58.8
+  },
+  "WORLD 2018-2026": {
+   "trades": 1231,
+   "per_week": 2.63,
+   "win": 34.4,
+   "avgR": -0.234,
+   "pct_yr": -19.2,
+   "maxdd": -87.2
+  },
+  "WORLD trail always": {
+   "trades": 1763,
+   "per_week": 1.61,
+   "win": 35.1,
+   "avgR": -0.144,
+   "pct_yr": -8.6,
+   "maxdd": -89.4
+  },
+  "WORLD 0.5% risk": {
+   "trades": 1612,
+   "per_week": 1.47,
+   "win": 34.9,
+   "avgR": -0.199,
+   "pct_yr": -5.1,
+   "maxdd": -72.6
+  },
+  "FULL 0.5% risk": {
+   "trades": 252,
+   "per_week": 2.03,
+   "win": 43.3,
+   "avgR": 0.054,
+   "pct_yr": 4.2,
+   "maxdd": -19.3
+  },
+  "ftmo/stock/trend": {
+   "trades": 158,
+   "per_week": 1.27,
+   "win": 25.9,
+   "avgR": 0.072,
+   "pct_yr": 0.1,
+   "maxdd": -0.3
+  },
+  "broad/stock/trend": {
+   "trades": 1697,
+   "per_week": 13.67,
+   "win": 25.5,
+   "avgR": -0.066,
+   "pct_yr": -0.4,
+   "maxdd": -3.6
+  },
+  "ftmo/metal/trend": {
+   "trades": 111,
+   "per_week": 0.1,
+   "win": 34.2,
+   "avgR": 0.573,
+   "pct_yr": 0.0,
+   "maxdd": -0.2
+  },
+  "ftmo/index/trend": {
+   "trades": 440,
+   "per_week": 0.4,
+   "win": 24.8,
+   "avgR": -0.37,
+   "pct_yr": -0.1,
+   "maxdd": -1.7
+  },
+  "ftmo/crypto/trend": {
+   "trades": 318,
+   "per_week": 0.65,
+   "win": 30.8,
+   "avgR": 0.553,
+   "pct_yr": 0.1,
+   "maxdd": -0.2
+  },
+  "ftmo/stock/rsi2dip": {
+   "trades": 57,
+   "per_week": 0.46,
+   "win": 63.2,
+   "avgR": 0.034,
+   "pct_yr": 0.0,
+   "maxdd": -0.1
+  },
+  "broad/stock/rsi2dip": {
+   "trades": 678,
+   "per_week": 5.46,
+   "win": 63.7,
+   "avgR": 0.064,
+   "pct_yr": 0.2,
+   "maxdd": -0.3
+  },
+  "ftmo/stock/kote": {
+   "trades": 158,
+   "per_week": 1.27,
+   "win": 67.7,
+   "avgR": 0.253,
+   "pct_yr": 0.2,
+   "maxdd": -0.3
+  },
+  "broad/stock/kote": {
+   "trades": 2255,
+   "per_week": 18.16,
+   "win": 59.9,
+   "avgR": 0.128,
+   "pct_yr": 1.2,
+   "maxdd": -3.5
+  },
+  "ftmo/metal/kote": {
+   "trades": 66,
+   "per_week": 0.06,
+   "win": 54.5,
+   "avgR": -0.092,
+   "pct_yr": -0.0,
+   "maxdd": -0.1
+  },
+  "ftmo/index/kote": {
+   "trades": 164,
+   "per_week": 0.15,
+   "win": 57.3,
+   "avgR": 0.076,
+   "pct_yr": 0.0,
+   "maxdd": -0.4
+  },
+  "ftmo/crypto/kote": {
+   "trades": 2456,
+   "per_week": 5.04,
+   "win": 43.9,
+   "avgR": -0.215,
+   "pct_yr": -0.3,
+   "maxdd": -2.7
+  }
+ },
+ "random": {
+  "ftmo/stock/random": 0.1156,
+  "broad/stock/random": -0.0349,
+  "ftmo/metal/random": 0.2721,
+  "ftmo/index/random": -0.3851,
+  "ftmo/crypto/random": 0.16319999999999998
+ }
+}

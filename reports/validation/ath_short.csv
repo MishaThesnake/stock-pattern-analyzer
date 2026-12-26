@@ -1,0 +1,17 @@
+exit,version,trades,win,R,lo90,hi90,random,random_better,years_up
+"Fixed trade: 2.9% stop, 7.4% target",first,2589,28.3121,-0.2533,-0.3096,-0.1973,-0.26,40.0,3/20
+"Fixed trade: 2.9% stop, 7.4% target",fresh,325,26.4615,-0.3125,-0.4398,-0.1729,-0.253,75.0,3/20
+"Fixed trade: 2.9% stop, 7.4% target",rejection,987,27.7609,-0.2604,-0.3571,-0.1632,-0.2528,55.0,6/20
+"Fixed trade: 2.9% stop, 7.4% target",stretched,4790,28.7474,-0.2462,-0.2974,-0.1977,-0.2487,50.0,2/20
+"1.5 ATR stop, 3 ATR target",first,2588,30.1391,-0.2765,-0.3307,-0.2222,-0.2609,75.0,4/20
+"1.5 ATR stop, 3 ATR target",fresh,325,27.6923,-0.3183,-0.4349,-0.189,-0.293,65.0,6/20
+"1.5 ATR stop, 3 ATR target",rejection,989,29.2214,-0.307,-0.4022,-0.2216,-0.251,95.0,5/20
+"1.5 ATR stop, 3 ATR target",stretched,4817,31.9286,-0.2302,-0.278,-0.1795,-0.2735,0.0,3/20
+"3 ATR stop, 3 ATR target",first,2587,39.8531,-0.2084,-0.2452,-0.1681,-0.1912,95.0,4/20
+"3 ATR stop, 3 ATR target",fresh,325,37.8462,-0.2188,-0.2978,-0.1366,-0.1784,85.0,6/20
+"3 ATR stop, 3 ATR target",rejection,935,41.2834,-0.1759,-0.2413,-0.1073,-0.1806,40.0,8/20
+"3 ATR stop, 3 ATR target",stretched,3606,42.2352,-0.171,-0.2042,-0.1356,-0.1964,10.0,3/20
+"3 ATR stop, out after 5 days",first,2590,40.6564,-0.0891,-0.1109,-0.0668,-0.0862,65.0,3/20
+"3 ATR stop, out after 5 days",fresh,325,37.2308,-0.1383,-0.187,-0.0889,-0.0889,90.0,6/20
+"3 ATR stop, out after 5 days",rejection,965,43.9378,-0.0821,-0.1225,-0.0415,-0.0823,50.0,9/20
+"3 ATR stop, out after 5 days",stretched,5082,42.68,-0.0728,-0.0934,-0.0532,-0.0873,5.0,3/20

@@ -1,0 +1,38 @@
+id,test,n,R,lo90,hi90,p0
+,"names that later fell 75%+: 82 of 178; the 10% with the biggest later gain: ['AAPL', 'AMAT', 'AMZN', 'AVGO', 'AXON', 'CAT', 'GILD', 'GOOG', 'KLAC', 'LLY', 'MA', 'META', 'MSFT', 'MU', 'NFLX', 'NVDA', 'TSLA', 'V']",0,,,,
+A1,as tested,601,0.081,0.0205,0.1401,0.0148
+A1,without the names that later fell 75%+ (one more layer of survivorship),325,0.0864,-0.0031,0.1689,0.0585
+A1,only the names that later fell 75%+,285,0.0678,-0.0136,0.1448,0.0855
+A1,without the 10% biggest later winners,418,0.0739,0.0126,0.1354,0.0253
+A1,"full losses (-1.05R) that would erase the profit: 46, that is 8 per 100 trades",601,,,,
+T1,as tested,1260,0.0886,0.0261,0.1537,0.009
+T1,without the names that later fell 75%+ (one more layer of survivorship),1260,0.0598,0.0025,0.1173,0.0445
+T1,only the names that later fell 75%+,1260,0.0412,-0.0205,0.1022,0.1295
+T1,without the 10% biggest later winners,1260,0.0599,0.0007,0.1214,0.048
+T1,"full losses (-1.05R) that would erase the profit: 106, that is 8 per 100 trades",1260,,,,
+T2,as tested,887,0.1719,0.0538,0.2869,0.0052
+T2,without the names that later fell 75%+ (one more layer of survivorship),798,0.1404,0.0333,0.2558,0.0162
+T2,only the names that later fell 75%+,677,0.1592,0.0375,0.282,0.0152
+T2,without the 10% biggest later winners,896,0.0389,-0.0619,0.1444,0.276
+T2,"full losses (-1.05R) that would erase the profit: 145, that is 16 per 100 trades",887,,,,
+T3,as tested,224,0.3147,0.0729,0.56,0.0152
+T3,without the names that later fell 75%+ (one more layer of survivorship),111,0.439,0.1312,0.7602,0.0127
+T3,only the names that later fell 75%+,128,0.2515,-0.0298,0.546,0.0705
+T3,without the 10% biggest later winners,176,0.1488,-0.0961,0.3882,0.165
+T3,"full losses (-1.05R) that would erase the profit: 67, that is 30 per 100 trades",224,,,,
+T4,as tested,866,0.1284,0.0488,0.2119,0.0035
+T4,without the names that later fell 75%+ (one more layer of survivorship),531,0.057,-0.0343,0.1552,0.155
+T4,only the names that later fell 75%+,339,0.2372,0.1278,0.3499,0.0002
+T4,without the 10% biggest later winners,645,0.0863,0.0053,0.1683,0.041
+T4,"full losses (-1.05R) that would erase the profit: 106, that is 12 per 100 trades",866,,,,
+T5,as tested,225,0.1739,0.0493,0.3058,0.011
+T5,without the names that later fell 75%+ (one more layer of survivorship),136,0.1832,0.0316,0.3407,0.026
+T5,only the names that later fell 75%+,89,0.1597,0.004,0.3298,0.0472
+T5,without the 10% biggest later winners,121,0.1307,-0.0178,0.2903,0.079
+T5,"full losses (-1.05R) that would erase the profit: 37, that is 17 per 100 trades",225,,,,
+A1,"random halves of the names, 20 draws: lowest / highest",20,0.0792,0.0371,0.1164,
+T1,"random halves of the names, 20 draws: lowest / highest",20,0.0568,0.0337,0.0768,
+T2,"random halves of the names, 20 draws: lowest / highest",20,0.1203,-0.0014,0.2083,
+T3,"random halves of the names, 20 draws: lowest / highest",20,0.3301,0.174,0.528,
+T4,"random halves of the names, 20 draws: lowest / highest",20,0.1242,0.0265,0.1729,
+T5,"random halves of the names, 20 draws: lowest / highest",20,0.1834,0.056,0.2446,

@@ -1,0 +1,10 @@
+LUK    same day, random stock         rule +0.266 (n 311) null mean +0.006 sd 0.134 n~308 p=0.030
+LUK    random day of the same month   rule +0.266 (n 311) null mean -0.040 sd 0.148 n~309 p=0.033
+KULL   same day, random stock         rule -0.016 (n 2328) null mean +0.033 sd 0.029 n~2364 p=0.960
+KULL   random day of the same month   rule -0.016 (n 2328) null mean -0.007 sd 0.030 n~2354 p=0.610
+SHORT  same day, random stock         rule -0.101 (n 1273) null mean -0.130 sd 0.042 n~1201 p=0.233
+SHORT  random day of the same month   rule -0.101 (n 1273) null mean -0.150 sd 0.062 n~1108 p=0.217
+LAW    same day, random stock         rule -0.054 (n 405) null mean +0.110 sd 0.111 n~401 p=0.960
+LAW    random day of the same month   rule -0.054 (n 405) null mean -0.023 sd 0.125 n~405 p=0.567
+LXRX {Timestamp('2020-12-28 00:00:00'): 50300000.0, Timestamp('2020-12-29 00:00:00'): 50500000.0, Timestamp('2020-12-30 00:00:00'): 50700000.0, Timestamp('2020-12-31 00:00:00'): 51000000.0}
+{Timestamp('2020-12-01 00:00:00'): 2.6, Timestamp('2020-12-02 00:00:00'): 3.0, Timestamp('2020-12-03 00:00:00'): 2.6, Timestamp('2020-12-04 00:00:00'): 3.0, Timestamp('2020-12-07 00:00:00'): 6.2, Timestamp('2020-12-08 00:00:00'): 629.4, Timestamp('2020-12-09 00:00:00'): 46.9, Timestamp('2020-12-10 00:00:00'): 37.4, Timestamp('2020-12-11 00:00:00'): 98.7, Timestamp('2020-12-14 00:00:00'): 19.9, Timestamp('2020-12-15 00:00:00'): 11.3, Timestamp('2020-12-16 00:00:00'): 11.6, Timestamp('2020-12-17 00:00:00'): 37.8, Timestamp('2020-12-18 00:00:00'): 27.5, Timestamp('2020-12-21 00:00:00'): 15.0, Timestamp('2020-12-22 00:00:00'): 21.6, Timestamp('2020-12-23 00:00:00'): 12.8, Timestamp('2020-12-24 00:00:00'): 6.7, Timestamp('2020-12-28 00:00:00'): 8.7, Timestamp('2020-12-29 00:00:00'): 8.0, Timestamp('2020-12-30 00:00:00'): 5.9, Timestamp('2020-12-31 00:00:00'): 9.7}

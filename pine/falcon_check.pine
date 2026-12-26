@@ -1,0 +1,75 @@
+//@version=6
+// Falcon Peak cross-check: four strategies, one stock per chart. Backtest only.
+// The 50-stock strength ranks of our tests cannot run in Pine, so they are left out here.
+strategy("Falcon Peak check", overlay = true, initial_capital = 100000, currency = currency.USD, pyramiding = 0,
+     commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2,
+     calc_on_every_tick = false, process_orders_on_close = false)
+
+which     = input.string("RSI-2 dip", "Strategy", options = ["RSI-2 dip", "Market dip", "Breakout", "Gap up"])
+riskPct   = input.float(1.0, "Risk per trade (% of equity)", minval = 0.05, step = 0.05)
+startDate = input.time(timestamp("01 Jan 2005 00:00 +0000"), "Start date")
+endDate   = input.time(timestamp("31 Dec 2030 00:00 +0000"), "End date")
+mktSym    = input.symbol("SP:SPX", "Market symbol")
+useMkt    = input.bool(true, "Market filter (above its 200-day average)")
+
+inWindow = time >= startDate and time <= endDate
+mClose = request.security(mktSym, timeframe.period, close, lookahead = barmerge.lookahead_off)
+mMA    = request.security(mktSym, timeframe.period, ta.sma(close, 200), lookahead = barmerge.lookahead_off)
+mRsi   = request.security(mktSym, timeframe.period, ta.rsi(close, 2), lookahead = barmerge.lookahead_off)
+mktOk  = not useMkt or mClose > mMA
+
+atr14 = ta.sma(ta.tr(true), 14)
+atr20 = ta.sma(ta.tr(true), 20)
+ma5   = ta.sma(close, 5)
+ma50  = ta.sma(close, 50)
+ma200 = ta.sma(close, 200)
+rsi2  = ta.rsi(close, 2)
+hi20  = ta.highest(close, 20)[1]
+vAvg  = ta.sma(volume, 50)[1]
+
+// Market dip: only the first day of each week with the market's 2-day RSI under 10
+var bool usedWeek = false
+if timeframe.change("W")
+    usedWeek := false
+mdip = mRsi < 10 and not usedWeek
+if mdip
+    usedWeek := true
+
+inPos = strategy.position_size > 0
+sig = switch which
+    "RSI-2 dip"  => close > ma50 and ma50 > ma200 and rsi2 < 10
+    "Market dip" => mdip and mktOk
+    "Breakout"   => close > hi20 and mktOk
+    "Gap up"     => open >= 1.05 * close[1] and close >= open and volume >= 2 * vAvg and mktOk
+    => false
+stopDist = switch which
+    "RSI-2 dip"  => 2.5 * atr14
+    "Market dip" => 2.5 * atr20
+    => 3.0 * atr20
+
+setup = barstate.isconfirmed and inWindow and not inPos and sig and stopDist > 0
+if setup
+    q = math.floor(strategy.equity * riskPct / 100 / stopDist)
+    if q > 0
+        if which == "RSI-2 dip"
+            strategy.entry("L", strategy.long, qty = q, limit = close - 0.5 * atr14)   // limit at the close minus half an ATR, next day only
+        else
+            strategy.entry("L", strategy.long, qty = q)
+        strategy.exit("S", "L", loss = stopDist / syminfo.mintick, comment_loss = "Stop")
+if barstate.isconfirmed and not inPos and not setup
+    strategy.cancel("L")
+
+barsIn = inPos ? bar_index - strategy.opentrades.entry_bar_index(0) + 1 : 0
+leave = switch which
+    "RSI-2 dip"  => close > ma5 or barsIn >= 10
+    "Market dip" => barsIn >= 5
+    "Breakout"   => close < ma50
+    "Gap up"     => barsIn >= 60
+    => false
+if inPos and barstate.isconfirmed and leave
+    strategy.close("L", comment = "Exit rule")
+
+plot(inPos ? strategy.position_avg_price - nz(stopDist[barsIn]) : na, "Stop-loss", color = color.red, style = plot.style_linebr, linewidth = 2)
+plot(which == "Breakout" ? ma50 : which == "RSI-2 dip" ? ma5 : na, "Exit average", color = color.new(color.blue, 30))
+plotshape(setup, "Signal", shape.triangleup, location.belowbar, color.green, size = size.small, text = "Buy")
+bgcolor(useMkt and not mktOk ? color.new(color.red, 92) : na, title = "Market below its average")

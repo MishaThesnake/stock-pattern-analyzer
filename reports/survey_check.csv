@@ -1,0 +1,14 @@
+group,strategy,trades,win,avgR,lo90,hi90,half1,half2,avgR_2x,pct_yr,maxdd,pct_yr_after_mid2022
+FTMO coins,Turtle 20-day breakout,1029,28.47,0.82,0.32,1.34,1.67,0.45,0.57,20.54,-33.53,6.77
+FTMO coins,Turtle 55-day breakout,538,23.61,1.21,0.43,2.02,2.92,0.3,0.81,20.4,-53.08,1.91
+FTMO coins,Bollinger breakout,1298,32.9,0.52,0.15,0.9,0.73,0.42,0.39,13.88,-29.36,3.65
+FTMO coins,MACD cross above 200-day,1015,29.36,0.23,0.02,0.46,0.45,0.08,0.15,9.69,-23.35,4.35
+FTMO coins,OURS (7 rules),318,30.82,0.55,0.11,0.98,0.76,0.3,0.43,,,
+other coins (unseen),Turtle 20-day breakout,2081,19.99,-0.1,-0.34,0.19,0.54,-0.36,-0.22,-10.27,-81.4,-23.95
+other coins (unseen),Turtle 55-day breakout,1490,11.81,-0.34,-0.61,-0.02,0.02,-0.47,-0.49,-9.78,-78.59,-20.03
+other coins (unseen),Bollinger breakout,2780,26.4,-0.01,-0.18,0.16,0.22,-0.13,-0.08,-5.72,-63.14,-14.51
+other coins (unseen),MACD cross above 200-day,2930,23.34,-0.01,-0.18,0.15,0.16,-0.1,-0.06,-1.93,-60.82,-15.4
+other coins (unseen),OURS (7 rules),1007,21.85,-0.01,-0.28,0.3,0.18,-0.13,-0.08,,,
+metals,MACD cross above 200-day,371,35.31,0.17,0.03,0.32,0.25,0.11,0.06,1.47,-13.37,3.54
+metals,New 52-week high,63,41.27,1.2,0.26,2.25,1.15,1.27,0.73,1.7,-14.05,3.65
+metals,OURS (6 rules),111,34.23,0.57,0.12,1.05,0.78,0.36,0.27,,,

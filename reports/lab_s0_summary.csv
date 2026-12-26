@@ -1,0 +1,43 @@
+,0
+trades,7202
+win,35.712302138294916
+avgR,-0.06564596511131826
+lo90,-0.09537925605934715
+hi90,-0.03564667474461362
+avgR_2x,-0.13615054952862465
+before_costs,0.004858619305988147
+per_week,6.334212840809147
+years_up,4/22
+grid_up,0.0
+grid_median,-0.05648808134972112
+best_cfg,20/50|50|3|none|trail
+best_avgR,-0.012398832786068353
+wf_rolling,-0.023629339752680893
+wf_anchored,-0.026468999115144227
+wf_anch_lo,-0.06624531928597484
+wf_trades,4561
+pbo,2.1445221445221447
+cpcv_up,0.0
+white_p,0.9735
+spa_p,1.0
+psr_base,0.019869657403378378
+dsr_base,6.599183779291329e-09
+dsr_best,0.014672542779227159
+min_years,inf
+have_years,21.865384615384617
+mc_dd_med,-92.94121353315148
+mc_dd_bad,-97.13081142296167
+mc_lose,100.0
+null_p_base,0.61
+null_p_best,0.02
+null_best_avg,-0.040320230201001124
+second_feed,-0.07276662157908907
+1 avg above 0 with range,False
+2 double costs,False
+3 walk-forward both,False
+4 beats null,False
+5 PBO<20%,True
+6 deflated Sharpe>95%,False
+7 SPA p<5%,False
+8 75% of grid up,False
+10 second feed above 0,False

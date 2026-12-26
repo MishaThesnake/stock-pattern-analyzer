@@ -1,0 +1,159 @@
+strategy,value,period,configs,trades_each,win,avgR,lo90,hi90,before_costs,setting
+Breakout and retest,close beyond,2005-2016,96,248,24.419,-0.138,-0.22,-0.058,-0.051,entry
+Breakout and retest,close beyond,2017-2026,96,218,25.067,-0.096,-0.196,0.004,0.007,entry
+Breakout and retest,intrabar break,2005-2016,96,449,16.945,-0.327,-0.387,-0.268,-0.24,entry
+Breakout and retest,intrabar break,2017-2026,96,412,16.781,-0.328,-0.394,-0.252,-0.227,entry
+Breakout and retest,retest,2005-2016,96,231,22.608,-0.097,-0.182,-0.015,0.002,entry
+Breakout and retest,retest,2017-2026,96,210,23.786,-0.031,-0.131,0.068,0.086,entry
+Breakout and retest,retest + candle,2005-2016,96,206,25.791,-0.162,-0.247,-0.079,-0.077,entry
+Breakout and retest,retest + candle,2017-2026,96,181,28.111,-0.085,-0.185,0.024,0.018,entry
+Breakout and retest,strong close,2005-2016,96,168,25.621,-0.117,-0.204,-0.035,-0.032,entry
+Breakout and retest,strong close,2017-2026,96,148,27.395,-0.047,-0.147,0.064,0.058,entry
+Mean reversion,at extension,2005-2016,96,819,38.267,-0.099,-0.132,-0.066,-0.036,entry
+Mean reversion,at extension,2017-2026,96,670,38.195,-0.109,-0.15,-0.072,-0.033,entry
+Mean reversion,back inside,2005-2016,96,718,39.76,-0.103,-0.131,-0.076,-0.043,entry
+Mean reversion,back inside,2017-2026,96,588,40.961,-0.076,-0.108,-0.042,-0.002,entry
+Mean reversion,rejection candle,2005-2016,96,327,38.91,-0.121,-0.165,-0.076,-0.062,entry
+Mean reversion,rejection candle,2017-2026,96,257,39.436,-0.102,-0.145,-0.059,-0.031,entry
+Mean reversion,structure break,2005-2016,88,45,46.237,-0.062,-0.148,0.021,-0.006,entry
+Mean reversion,structure break,2017-2026,80,35,48.191,-0.012,-0.118,0.096,0.047,entry
+Momentum pullback,BASELINE impulse entry,2005-2016,20,974,28.384,-0.04,-0.097,0.023,0.042,entry
+Momentum pullback,BASELINE impulse entry,2017-2026,20,737,28.592,-0.056,-0.13,0.021,0.045,entry
+Momentum pullback,directional candle,2005-2016,72,593,23.868,-0.133,-0.202,-0.056,-0.05,entry
+Momentum pullback,directional candle,2017-2026,72,462,25.665,-0.069,-0.149,0.016,0.036,entry
+Momentum pullback,retest of break,2005-2016,72,164,24.271,-0.162,-0.268,-0.045,-0.08,entry
+Momentum pullback,retest of break,2017-2026,72,128,27.703,-0.043,-0.161,0.077,0.056,entry
+Momentum pullback,small consolidation break,2005-2016,72,215,26.284,-0.133,-0.228,-0.026,-0.058,entry
+Momentum pullback,small consolidation break,2017-2026,72,175,28.676,-0.061,-0.159,0.041,0.035,entry
+Momentum pullback,structure break,2005-2016,72,178,26.669,-0.135,-0.232,-0.026,-0.056,entry
+Momentum pullback,structure break,2017-2026,72,140,28.867,-0.056,-0.168,0.057,0.041,entry
+Trend pullback,20 EMA,2005-2016,42,378,26.479,-0.142,-0.233,-0.041,-0.063,entry
+Trend pullback,20 EMA,2017-2026,42,320,27.341,-0.111,-0.23,0.01,-0.015,entry
+Trend pullback,50 EMA,2005-2016,42,191,26.39,-0.118,-0.263,0.035,-0.034,entry
+Trend pullback,50 EMA,2017-2026,42,166,28.929,-0.09,-0.229,0.057,0.014,entry
+Trend pullback,Fib 38-62%,2005-2016,42,253,26.291,-0.133,-0.271,-0.004,-0.056,entry
+Trend pullback,Fib 38-62%,2017-2026,42,224,28.459,-0.116,-0.235,0.01,-0.012,entry
+Trend pullback,any pullback,2005-2016,42,763,27.046,-0.104,-0.173,-0.027,-0.024,entry
+Trend pullback,any pullback,2017-2026,42,631,28.609,-0.077,-0.156,0.004,0.022,entry
+Trend pullback,broken swing high,2005-2016,42,199,30.579,0.014,-0.131,0.169,0.093,entry
+Trend pullback,broken swing high,2017-2026,42,192,27.383,-0.141,-0.267,-0.012,-0.05,entry
+Trend pullback,demand zone,2005-2016,42,23,35.072,-0.052,-0.356,0.291,0.037,entry
+Trend pullback,demand zone,2017-2026,42,16,33.284,0.071,-0.329,0.535,0.144,entry
+Trend pullback,none,2005-2016,6,280,37.143,-0.014,-0.124,0.1,0.052,entry
+Trend pullback,none,2017-2026,6,240,37.752,0.023,-0.089,0.143,0.102,entry
+Breakout and retest,30 bars,2005-2016,240,339,21.388,-0.228,-0.301,-0.156,-0.141,a
+Breakout and retest,30 bars,2017-2026,240,295,22.562,-0.17,-0.253,-0.083,-0.067,a
+Breakout and retest,60 bars,2005-2016,240,182,22.829,-0.139,-0.236,-0.045,-0.049,a
+Breakout and retest,60 bars,2017-2026,240,172,22.886,-0.138,-0.248,-0.023,-0.03,a
+Mean reversion,2.5 ATR from mean,2005-2016,92,460,39.488,-0.096,-0.132,-0.06,-0.035,a
+Mean reversion,2.5 ATR from mean,2017-2026,92,366,40.256,-0.078,-0.119,-0.039,-0.005,a
+Mean reversion,Bollinger 2 SD,2005-2016,96,760,39.491,-0.093,-0.122,-0.067,-0.033,a
+Mean reversion,Bollinger 2 SD,2017-2026,96,636,39.568,-0.102,-0.137,-0.071,-0.027,a
+Mean reversion,RSI under 30,2005-2016,92,354,40.276,-0.091,-0.128,-0.056,-0.032,a
+Mean reversion,RSI under 30,2017-2026,88,287,39.844,-0.098,-0.136,-0.061,-0.027,a
+Mean reversion,z-score 2.5,2005-2016,96,365,36.792,-0.145,-0.19,-0.101,-0.082,a
+Mean reversion,z-score 2.5,2017-2026,92,307,38.897,-0.09,-0.136,-0.047,-0.014,a
+Momentum pullback,4 ATR impulse,2005-2016,154,315,25.822,-0.114,-0.187,-0.03,-0.032,a
+Momentum pullback,4 ATR impulse,2017-2026,154,249,27.523,-0.059,-0.139,0.027,0.043,a
+Momentum pullback,ADX over 25,2005-2016,154,349,25.194,-0.123,-0.196,-0.043,-0.044,a
+Momentum pullback,ADX over 25,2017-2026,154,270,27.131,-0.063,-0.153,0.029,0.038,a
+Trend pullback,BASELINE breakout,2005-2016,6,280,37.143,-0.014,-0.124,0.1,0.052,a
+Trend pullback,BASELINE breakout,2017-2026,6,240,37.752,0.023,-0.089,0.143,0.102,a
+Trend pullback,rejection candle,2005-2016,84,386,25.526,-0.061,-0.15,0.042,0.027,a
+Trend pullback,rejection candle,2017-2026,84,348,24.037,-0.134,-0.235,-0.029,-0.023,a
+Trend pullback,retest of break,2005-2016,84,247,27.0,-0.171,-0.259,-0.07,-0.097,a
+Trend pullback,retest of break,2017-2026,84,207,31.27,-0.074,-0.18,0.034,0.015,a
+Trend pullback,structure break,2005-2016,84,270,29.925,-0.103,-0.195,-0.004,-0.031,a
+Trend pullback,structure break,2017-2026,84,220,32.097,-0.061,-0.172,0.046,0.026,a
+Breakout and retest,tight range,2005-2016,240,170,21.648,-0.22,-0.305,-0.138,-0.133,b
+Breakout and retest,tight range,2017-2026,240,148,22.715,-0.158,-0.253,-0.049,-0.053,b
+Breakout and retest,wide range,2005-2016,240,351,22.009,-0.186,-0.255,-0.119,-0.097,b
+Breakout and retest,wide range,2017-2026,240,319,22.666,-0.158,-0.236,-0.076,-0.053,b
+Mean reversion,ADX under 20,2005-2016,128,192,38.503,-0.106,-0.154,-0.06,-0.043,b
+Mean reversion,ADX under 20,2017-2026,128,173,38.737,-0.115,-0.166,-0.064,-0.035,b
+Mean reversion,any regime,2005-2016,128,982,39.53,-0.098,-0.125,-0.071,-0.037,b
+Mean reversion,any regime,2017-2026,128,780,40.14,-0.083,-0.113,-0.054,-0.01,b
+Mean reversion,flat average,2005-2016,120,272,37.972,-0.123,-0.167,-0.081,-0.063,b
+Mean reversion,flat average,2017-2026,112,234,38.516,-0.114,-0.171,-0.067,-0.042,b
+Momentum pullback,any 15-62%,2005-2016,96,413,24.94,-0.136,-0.209,-0.054,-0.055,b
+Momentum pullback,any 15-62%,2017-2026,96,324,27.233,-0.054,-0.14,0.035,0.046,b
+Momentum pullback,medium 38-62%,2005-2016,96,220,26.753,-0.103,-0.191,0.001,-0.022,b
+Momentum pullback,medium 38-62%,2017-2026,96,187,27.638,-0.077,-0.181,0.023,0.024,b
+Momentum pullback,no pullback,2005-2016,20,974,28.384,-0.04,-0.097,0.023,0.042,b
+Momentum pullback,no pullback,2017-2026,20,737,28.592,-0.056,-0.13,0.021,0.045,b
+Momentum pullback,shallow 15-38%,2005-2016,96,229,22.719,-0.174,-0.268,-0.072,-0.093,b
+Momentum pullback,shallow 15-38%,2017-2026,96,167,25.961,-0.06,-0.167,0.057,0.043,b
+Trend pullback,daily + weekly trend,2005-2016,126,255,27.321,-0.096,-0.187,0.0,-0.019,b
+Trend pullback,daily + weekly trend,2017-2026,126,220,28.457,-0.087,-0.188,0.015,0.011,b
+Trend pullback,daily trend,2005-2016,132,345,27.557,-0.106,-0.183,-0.023,-0.025,b
+Trend pullback,daily trend,2017-2026,132,294,28.464,-0.101,-0.185,-0.018,-0.002,b
+Breakout and retest,daily trend,2005-2016,240,109,23.251,-0.137,-0.268,-0.016,-0.041,c
+Breakout and retest,daily trend,2017-2026,240,105,23.145,-0.144,-0.28,-0.001,-0.038,c
+Breakout and retest,no filter,2005-2016,240,412,21.533,-0.213,-0.28,-0.15,-0.127,c
+Breakout and retest,no filter,2017-2026,240,362,22.547,-0.162,-0.245,-0.074,-0.057,c
+Mean reversion,,2005-2016,376,487,39.114,-0.104,-0.13,-0.077,-0.042,c
+Mean reversion,,2017-2026,368,403,39.643,-0.093,-0.127,-0.063,-0.02,c
+Momentum pullback,,2005-2016,308,332,25.491,-0.119,-0.187,-0.044,-0.038,c
+Momentum pullback,,2017-2026,308,259,27.319,-0.061,-0.138,0.021,0.04,c
+Trend pullback,,2005-2016,258,301,27.459,-0.102,-0.181,-0.015,-0.022,c
+Trend pullback,,2017-2026,258,258,28.462,-0.095,-0.183,-0.008,0.003,c
+Breakout and retest,2R,2005-2016,80,280,30.05,-0.171,-0.215,-0.126,-0.103,exit
+Breakout and retest,2R,2017-2026,80,253,31.089,-0.147,-0.202,-0.092,-0.068,exit
+Breakout and retest,3R,2005-2016,80,265,22.292,-0.209,-0.269,-0.151,-0.129,exit
+Breakout and retest,3R,2017-2026,80,237,23.99,-0.153,-0.227,-0.078,-0.06,exit
+Breakout and retest,4R,2005-2016,80,256,18.124,-0.229,-0.304,-0.154,-0.138,exit
+Breakout and retest,4R,2017-2026,80,230,20.068,-0.149,-0.237,-0.058,-0.044,exit
+Breakout and retest,ATR trail,2005-2016,80,247,15.994,-0.246,-0.356,-0.132,-0.127,exit
+Breakout and retest,ATR trail,2017-2026,80,219,16.962,-0.195,-0.318,-0.044,-0.05,exit
+Breakout and retest,level,2005-2016,80,257,19.729,-0.184,-0.265,-0.102,-0.095,exit
+Breakout and retest,level,2017-2026,80,230,21.072,-0.142,-0.231,-0.049,-0.038,exit
+Breakout and retest,swing trail,2005-2016,80,258,24.16,-0.15,-0.236,-0.071,-0.061,exit
+Breakout and retest,swing trail,2017-2026,80,231,21.746,-0.166,-0.263,-0.045,-0.057,exit
+Mean reversion,1R,2005-2016,94,495,47.769,-0.099,-0.122,-0.076,-0.044,exit
+Mean reversion,1R,2017-2026,92,411,48.523,-0.094,-0.122,-0.07,-0.029,exit
+Mean reversion,2R,2005-2016,94,479,32.265,-0.104,-0.138,-0.073,-0.036,exit
+Mean reversion,2R,2017-2026,92,396,32.549,-0.11,-0.148,-0.075,-0.027,exit
+Mean reversion,half mean + 2R,2005-2016,94,479,34.173,-0.104,-0.134,-0.075,-0.04,exit
+Mean reversion,half mean + 2R,2017-2026,92,396,34.3,-0.094,-0.13,-0.062,-0.017,exit
+Mean reversion,mean,2005-2016,94,494,41.871,-0.107,-0.137,-0.078,-0.049,exit
+Mean reversion,mean,2017-2026,92,409,42.763,-0.075,-0.112,-0.041,-0.005,exit
+Momentum pullback,2R,2005-2016,52,375,32.017,-0.108,-0.16,-0.049,-0.043,exit
+Momentum pullback,2R,2017-2026,52,293,34.109,-0.06,-0.12,-0.002,0.019,exit
+Momentum pullback,3R,2005-2016,52,347,24.612,-0.117,-0.186,-0.041,-0.037,exit
+Momentum pullback,3R,2017-2026,52,273,26.31,-0.066,-0.141,0.012,0.031,exit
+Momentum pullback,4R,2005-2016,52,330,20.756,-0.127,-0.207,-0.036,-0.037,exit
+Momentum pullback,4R,2017-2026,52,259,22.451,-0.051,-0.143,0.046,0.061,exit
+Momentum pullback,ATR trail,2005-2016,52,304,21.215,-0.11,-0.215,0.008,-0.005,exit
+Momentum pullback,ATR trail,2017-2026,52,237,22.956,-0.113,-0.223,0.009,0.023,exit
+Momentum pullback,level,2005-2016,48,288,24.436,-0.169,-0.25,-0.079,-0.093,exit
+Momentum pullback,level,2017-2026,48,228,27.885,-0.008,-0.107,0.091,0.088,exit
+Momentum pullback,swing trail,2005-2016,52,344,28.404,-0.094,-0.157,-0.025,-0.021,exit
+Momentum pullback,swing trail,2017-2026,52,265,29.061,-0.061,-0.138,0.023,0.031,exit
+Trend pullback,2R,2005-2016,37,327,32.657,-0.105,-0.172,-0.037,-0.036,exit
+Trend pullback,2R,2017-2026,37,279,34.092,-0.081,-0.16,-0.01,0.002,exit
+Trend pullback,3R,2005-2016,37,305,26.012,-0.121,-0.197,-0.037,-0.038,exit
+Trend pullback,3R,2017-2026,37,261,27.431,-0.074,-0.17,0.02,0.025,exit
+Trend pullback,4R,2005-2016,37,293,22.79,-0.114,-0.206,-0.011,-0.022,exit
+Trend pullback,4R,2017-2026,37,249,22.773,-0.12,-0.228,-0.005,-0.007,exit
+Trend pullback,ATR trail,2005-2016,37,300,22.571,-0.07,-0.195,0.08,0.025,exit
+Trend pullback,ATR trail,2017-2026,37,255,24.391,-0.071,-0.217,0.089,0.051,exit
+Trend pullback,half 2R + trail,2005-2016,37,289,32.163,-0.095,-0.186,0.008,-0.012,exit
+Trend pullback,half 2R + trail,2017-2026,37,247,33.753,-0.08,-0.181,0.024,0.023,exit
+Trend pullback,level,2005-2016,36,205,24.396,-0.166,-0.282,-0.047,-0.081,exit
+Trend pullback,level,2017-2026,36,183,25.735,-0.179,-0.297,-0.059,-0.077,exit
+Trend pullback,swing trail,2005-2016,37,383,29.605,-0.072,-0.135,-0.013,-0.013,exit
+Trend pullback,swing trail,2017-2026,37,329,29.465,-0.087,-0.153,-0.019,-0.014,exit
+Breakout and retest,4H,2005-2016,240,428,21.516,-0.208,-0.281,-0.136,-0.124,tf
+Breakout and retest,4H,2017-2026,240,385,22.808,-0.139,-0.227,-0.043,-0.037,tf
+Breakout and retest,D,2005-2016,240,93,23.608,-0.146,-0.305,0.024,-0.042,tf
+Breakout and retest,D,2017-2026,240,82,22.088,-0.25,-0.398,-0.111,-0.128,tf
+Mean reversion,4H,2005-2016,188,857,38.889,-0.109,-0.138,-0.082,-0.048,tf
+Mean reversion,4H,2017-2026,188,680,39.502,-0.098,-0.132,-0.067,-0.023,tf
+Mean reversion,D,2005-2016,188,117,40.762,-0.06,-0.13,0.016,-0.0,tf
+Mean reversion,D,2017-2026,180,113,40.529,-0.064,-0.147,0.016,0.003,tf
+Momentum pullback,4H,2005-2016,154,588,25.451,-0.105,-0.178,-0.026,-0.027,tf
+Momentum pullback,4H,2017-2026,154,453,27.415,-0.043,-0.128,0.041,0.054,tf
+Momentum pullback,D,2005-2016,154,76,25.801,-0.224,-0.353,-0.086,-0.123,tf
+Momentum pullback,D,2017-2026,154,66,26.665,-0.182,-0.328,-0.039,-0.051,tf
+Trend pullback,4H,2005-2016,258,301,27.459,-0.102,-0.181,-0.015,-0.022,tf
+Trend pullback,4H,2017-2026,258,258,28.462,-0.095,-0.183,-0.008,0.003,tf

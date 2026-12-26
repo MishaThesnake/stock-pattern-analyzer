@@ -1,0 +1,22 @@
+                               trades  per_week  min_year   win   avgR   lo90   hi90  avgR_2x  half1  half2  costR
+FTMO stocks                    1200.0      2.89     120.0  53.6  0.069 -0.001  0.139    0.034  0.024  0.107  0.035
+Wider list, ten groups of 45  12000.0     28.89    1200.0  52.9  0.025 -0.032  0.085   -0.016 -0.003  0.048  0.040
+Wider list, top 6 of all 450   1200.0      2.89     120.0  55.1  0.089  0.014  0.171    0.063  0.032  0.137  0.026
+wider groups above zero: 9 of 10
+FTMO random stock on random days: mean +0.006, 5-95% -0.032 to +0.041; rule beats 100% of runs
+FTMO random stock on the same days: mean +0.021, 5-95% -0.006 to +0.044; rule beats 100% of runs
+Wider list random: any day -0.009, same days -0.002
+           FTMO                Wider                
+           size   mean     sum  size   mean      sum
+entry_date                                          
+2019        132  0.149  19.634  1320  0.142  187.403
+2020        120  0.127  15.257  1200  0.013   15.486
+2021        138  0.021   2.931  1380 -0.007  -10.274
+2022        168 -0.137 -22.957  1680 -0.125 -210.592
+2023        168  0.125  21.033  1680  0.008   12.902
+2024        168  0.294  49.424  1680  0.161  270.552
+2025        144 -0.006  -0.875  1440  0.079  113.044
+2026        162 -0.008  -1.301  1620 -0.052  -84.075
+entry days: 200 | avgR without best 5 entry days: 0.035 | worst entry day sum R: -6.7 | days held: 6.7 | stopped: 14 %
+total R 83.1 | worst drop in closed R: -37.2
+most traded: {'NVDA': 85, 'AMD': 78, 'MSTR': 65, 'AVGO': 64, 'TSLA': 63, 'PLTR': 57, 'ASML': 53, 'GE': 51}

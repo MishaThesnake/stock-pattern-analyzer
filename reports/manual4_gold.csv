@@ -1,0 +1,15 @@
+strategy,tf,period,trades,avgR,random_avgR
+Trend pullback,4H,2006-2016,8574,-0.072,-0.094
+Trend pullback,4H,2017-2026,8758,0.038,0.169
+Breakout and retest,4H,2006-2016,7841,-0.191,-0.125
+Breakout and retest,4H,2017-2026,8222,0.244,0.108
+Breakout and retest,D,2006-2016,1788,0.032,0.223
+Breakout and retest,D,2017-2026,1971,0.262,0.443
+Mean reversion,4H,2006-2016,8581,-0.126,-0.082
+Mean reversion,4H,2017-2026,6478,-0.063,-0.014
+Mean reversion,D,2006-2016,986,-0.071,-0.009
+Mean reversion,D,2017-2026,773,0.054,0.09
+Momentum pullback,4H,2006-2016,10080,-0.042,-0.056
+Momentum pullback,4H,2017-2026,8660,0.244,0.148
+Momentum pullback,D,2006-2016,1097,-0.182,0.109
+Momentum pullback,D,2017-2026,1184,0.281,0.413

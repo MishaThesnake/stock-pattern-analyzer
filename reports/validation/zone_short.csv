@@ -1,0 +1,17 @@
+exit,version,trades,win,R,lo90,hi90,random,random_better
+"Fixed trade: 2.9% stop, 7.4% target",touch2,10839,26.46,-0.2611,-0.2983,-0.2259,-0.2375,95.0
+"Fixed trade: 2.9% stop, 7.4% target",touch3,5932,26.2812,-0.26,-0.3047,-0.2174,-0.2292,100.0
+"Fixed trade: 2.9% stop, 7.4% target",touch2_turn,8548,26.6729,-0.2576,-0.2986,-0.2129,-0.24,75.0
+"Fixed trade: 2.9% stop, 7.4% target",touch3_turn,4479,26.5015,-0.2549,-0.3033,-0.2093,-0.2355,80.0
+"1.5 ATR stop, 3 ATR target",touch2,10289,31.1498,-0.2464,-0.2813,-0.2088,-0.2408,65.0
+"1.5 ATR stop, 3 ATR target",touch3,5646,30.6235,-0.2496,-0.2935,-0.2075,-0.2407,70.0
+"1.5 ATR stop, 3 ATR target",touch2_turn,8207,31.266,-0.2408,-0.2789,-0.2008,-0.2376,60.0
+"1.5 ATR stop, 3 ATR target",touch3_turn,4335,30.6113,-0.2546,-0.2991,-0.2119,-0.2355,80.0
+"3 ATR stop, 3 ATR target",touch2,8729,40.8982,-0.1963,-0.2236,-0.1682,-0.181,90.0
+"3 ATR stop, 3 ATR target",touch3,4841,39.9917,-0.2005,-0.2327,-0.1706,-0.1789,100.0
+"3 ATR stop, 3 ATR target",touch2_turn,7074,40.7266,-0.1914,-0.2198,-0.1636,-0.1765,95.0
+"3 ATR stop, 3 ATR target",touch3_turn,3744,39.8237,-0.196,-0.2292,-0.1666,-0.1727,90.0
+"3 ATR stop, out after 5 days",touch2,12886,42.6044,-0.0875,-0.1012,-0.0721,-0.0801,100.0
+"3 ATR stop, out after 5 days",touch3,6959,41.7014,-0.0913,-0.1082,-0.0746,-0.0757,95.0
+"3 ATR stop, out after 5 days",touch2_turn,9546,41.9966,-0.0907,-0.1077,-0.0726,-0.0813,100.0
+"3 ATR stop, out after 5 days",touch3_turn,4962,40.9915,-0.0957,-0.114,-0.0779,-0.0758,100.0

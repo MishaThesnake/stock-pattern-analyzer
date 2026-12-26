@@ -1,0 +1,13 @@
+id,cls,totalR,top5,top10,R_less10,R_less1pct,best_names,R_less_best3names,R_less_best10names,names,names_up
+A1,stock,48.6712,0.2334,0.3867,0.0505,0.06,"{'BIDU': np.float64(6.8), 'META': np.float64(6.2), 'NVDA': np.float64(5.2), 'AVGO': np.float64(3.3)}",0.0554,0.0196,116,0.6552
+A2,metal,60.9923,0.652,1.0164,-0.0087,0.3715,"{'XAUUSD': np.float64(27.0), 'XPTUSD': np.float64(25.3), 'XAGUSD': np.float64(8.8)}",,,3,1.0
+B1,metal,37.8147,0.2658,0.5197,0.0618,0.1052,"{'XAUUSD': np.float64(24.2), 'XPTUSD': np.float64(7.8), 'XAGUSD': np.float64(5.8)}",,,3,1.0
+T1,stock,111.6689,0.1584,0.2686,0.0653,0.0618,"{'META': np.float64(12.5), 'NVDA': np.float64(12.0), 'PLTR': np.float64(8.2), 'V': np.float64(7.1)}",0.0673,0.0406,121,0.5455
+T2,stock,152.4682,0.4073,0.6785,0.0559,0.0731,"{'TSLA': np.float64(24.3), 'MU': np.float64(24.2), 'BA': np.float64(19.7), 'AMZN': np.float64(16.6)}",0.1004,-0.0069,128,0.4453
+T3,stock,70.4819,0.5608,0.916,0.0277,0.2385,"{'MU': np.float64(12.1), 'TSLA': np.float64(10.4), 'META': np.float64(9.6), 'PLTR': np.float64(8.5)}",0.1852,-0.0456,87,0.5057
+T4,stock,111.2322,0.222,0.3927,0.0789,0.0873,"{'NVDA': np.float64(16.0), 'TSLA': np.float64(13.7), 'PLTR': np.float64(12.4), 'BA': np.float64(9.7)}",0.0851,0.0231,115,0.5304
+T5,stock,39.1342,0.4214,0.7429,0.0468,0.1442,"{'AAPL': np.float64(6.6), 'PFE': np.float64(6.1), 'LLY': np.float64(4.3), 'NFLX': np.float64(3.9)}",0.1079,0.0228,68,0.5882
+A2,stock,131.8925,0.272,0.4883,0.0809,0.094,"{'NVDA': np.float64(20.6), 'MU': np.float64(20.4), 'AAPL': np.float64(17.3), 'TSLA': np.float64(14.9)}",0.0919,-0.0212,113,0.531
+A3,index,18.691,0.4993,0.9024,0.0144,0.1227,"{'JP225': np.float64(6.8), 'HK50': np.float64(5.1), 'US2000': np.float64(3.4), 'US500': np.float64(2.5)}",0.0372,,12,0.8333
+A2,crypto,80.7191,0.9942,1.5708,-0.1057,0.0295,"{'BNBUSD': np.float64(18.0), 'XRPUSD': np.float64(17.8), 'SOLUSD': np.float64(17.0), 'ADAUSD': np.float64(16.0)}",0.0687,-0.1378,106,0.4151
+T6,fx,37.1641,0.9719,1.5863,-0.1556,0.1896,{'XAUUSD': np.float64(37.2)},,,1,1.0

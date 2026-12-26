@@ -1,0 +1,8 @@
+S0 XAUUSD False signals 997890 diffs 0
+S0 XAUUSD True signals 416232 diffs 0
+S0 EURUSD False signals 682452 diffs 0
+S0 EURUSD True signals 505116 diffs 0
+S0 GBPUSD False signals 724884 diffs 0
+S0 GBPUSD True signals 927270 diffs 0
+S0 USDJPY False signals 823596 diffs 0
+S0 USDJPY True signals 533892 diffs 0

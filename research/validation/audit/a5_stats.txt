@@ -1,0 +1,84 @@
+1. CHECKS OF THE STATISTICS CODE ON MADE-UP DATA
+   no edge: PBO builder 44%, my version 44%; CPCV paths up 4/9
+   one real setting: PBO builder 1%, my version 1%; CPCV paths up 9/9
+   27 near-copies, no edge: PBO builder 61%, my version 67%; CPCV paths up 7/9
+
+2. DEFLATED SHARPE: 2770 settings, spread of weekly Sharpe 0.1033 (yearly 0.75), lowest -10.36, highest 0.62 a year; the bar is a yearly Sharpe of 2.63
+id    cls  yearly_sharpe  psr0  dsr_builder  dsr_luck_only  dsr_27  own_spread  wf_roll  lo90_roll  p_roll  n_roll  wf_anch  lo90_anch  p_anch  n_anch    n  entry_weeks  se_iid  se_month
+A1  stock          0.484 0.977          0.0          0.123   0.572       0.132    0.032     -0.026   0.180     630    0.040     -0.010   0.092     647  601          341   0.027     0.036
+A2  metal          0.410 0.994          0.0          0.013   0.422       0.075    0.564      0.130   0.015      86    0.556      0.129   0.015      72  125          102   0.229     0.279
+B1  metal          0.379 0.964          0.0          0.036   0.395       0.119    0.179      0.027   0.026     238    0.215      0.045   0.016     216  304          222   0.063     0.076
+T1  stock          0.507 0.992          0.0          0.109   0.707       0.115    0.041     -0.027   0.168     907    0.034     -0.029   0.193     782 1260          195   0.021     0.038
+T2  stock          0.550 0.999          0.0          0.110   0.814       0.143    0.216      0.050   0.015     757    0.172      0.040   0.015     734  887          456   0.059     0.069
+T3  stock          0.483 0.996          0.0          0.061   0.692       0.093    0.153     -0.063   0.126     321    0.346      0.063   0.018     202  224          175   0.132     0.148
+T4  stock          0.607 0.998          0.0          0.216   0.852       0.146    0.029     -0.062   0.298     901    0.131      0.043   0.008     720  866          573   0.039     0.049
+T5  stock          0.604 0.996          0.0          0.105   0.744       0.161    0.080     -0.068   0.199     145    0.192      0.057   0.010     182  225          165   0.066     0.076
+A2  stock          0.433 0.984          0.0          0.049   0.485       0.120    0.114     -0.044   0.122     636    0.224      0.049   0.024     516  844          510   0.069     0.089
+A3  index          0.171 0.758          0.0          0.006   0.129       0.048    0.165     -0.159   0.200      77    0.148     -0.094   0.168     110  137           50   0.086     0.182
+A2 crypto          0.487 0.935          0.0          0.007   0.218       0.068   -0.104     -0.469   0.677     228   -0.100     -0.472   0.672     225  446          172   0.127     0.171
+T6     fx          0.354 0.971          0.0          0.011   0.101       0.187    0.388      0.011   0.044      90    0.092     -0.167   0.283     123  150          137   0.154     0.159
+
+3. MANY TESTS AT ONCE: chance of an average at or below zero (months redrawn 20,000 times), all strategy-class pairs of this run
+   pairs 45
+id    cls      R      p   holm    fdr
+T4  stock 0.1284 0.0038 0.1687 0.1125
+T2  stock 0.1719 0.0058 0.2530 0.1125
+T1  stock 0.0886 0.0082 0.3526 0.1125
+T5  stock 0.1739 0.0106 0.4473 0.1125
+T3  stock 0.3147 0.0136 0.5596 0.1125
+A1  stock 0.0810 0.0150 0.6000 0.1125
+A2  metal 0.4879 0.0347 1.0000 0.2070
+A2  stock 0.1563 0.0368 1.0000 0.2070
+B1  metal 0.1244 0.0479 1.0000 0.2293
+T6     fx 0.2478 0.0510 1.0000 0.2293
+E1   wide 0.2661 0.0984 1.0000 0.4023
+A2 crypto 0.1810 0.1525 1.0000 0.5719
+A3  index 0.1364 0.2004 1.0000 0.6935
+A6   wide 0.0264 0.2242 1.0000 0.7208
+B6  stock 0.0244 0.3146 1.0000 0.9199
+B2 crypto 0.0384 0.3444 1.0000 0.9199
+
+4. HOW OFTEN WOULD A STRATEGY WITH NO EDGE PASS m3, m4, m7 and an 80% range above 0? (its own weekly table with every setting shifted to average zero, weeks redrawn in blocks of 8)
+id   cls    m3    m4    m7  range80  all_but_twin
+A1 stock 0.403 0.383 0.377    0.137         0.120
+A2 metal 0.443 0.450 0.397    0.123         0.123
+B1 metal 0.410 0.337 0.363    0.110         0.097
+T1 stock 0.383 0.323 0.357    0.097         0.070
+T2 stock 0.340 0.360 0.287    0.113         0.057
+T3 stock 0.377 0.340 0.280    0.070         0.047
+T4 stock 0.413 0.353 0.323    0.097         0.077
+T5 stock 0.343 0.287 0.187    0.123         0.057
+
+5. AGAINST BUY AND HOLD (daily, 1% risk per trade, builder daily series)
+id   cls  sharpe                versus  hold_sharpe  hold_sharpe_after_financing  corr  alpha_pct_a_year   lo90  hi90     p
+A1 stock   0.465            Nasdaq 100        0.700                        0.335 0.281             1.329 -0.509 3.071 0.114
+A1 stock   0.465   equal mix of the 50        0.549                        0.205 0.256             1.607 -0.195 3.340 0.068
+A2 metal   0.280                  gold        0.742                        0.199 0.412            -0.255 -3.911 3.561 0.568
+A2 metal   0.280 equal mix of 3 metals        0.552                        0.127 0.473             0.193 -3.371 3.856 0.487
+B1 metal   0.359                  gold        0.671                        0.136 0.451             0.267 -1.349 1.804 0.398
+B1 metal   0.359 equal mix of 3 metals        0.493                        0.076 0.492             0.553 -1.028 2.057 0.285
+T1 stock   0.514            Nasdaq 100        0.716                        0.353 0.277             3.268 -0.175 6.692 0.060
+T1 stock   0.514   equal mix of the 50        0.557                        0.213 0.267             3.782  0.407 7.195 0.037
+T2 stock   0.371            Nasdaq 100        0.712                        0.348 0.496             0.357 -6.400 6.732 0.493
+T2 stock   0.371   equal mix of the 50        0.559                        0.214 0.451             2.326 -4.548 8.903 0.296
+T3 stock   0.443            Nasdaq 100        0.729                        0.365 0.358             1.390 -1.296 4.111 0.216
+T3 stock   0.443   equal mix of the 50        0.575                        0.231 0.343             1.876 -0.819 4.543 0.137
+T4 stock   0.531            Nasdaq 100        0.712                        0.348 0.429             2.247 -1.134 5.495 0.142
+T4 stock   0.531   equal mix of the 50        0.557                        0.213 0.392             3.108 -0.242 6.336 0.065
+T5 stock   0.627            Nasdaq 100        0.909                        0.522 0.322             1.337 -0.301 2.938 0.089
+T5 stock   0.627   equal mix of the 50        0.730                        0.353 0.313             1.593 -0.059 3.284 0.058
+A2 stock   0.259            Nasdaq 100        0.705                        0.341 0.493            -2.141 -9.429 4.869 0.706
+A2 stock   0.259   equal mix of the 50        0.554                        0.209 0.447             0.272 -7.120 7.343 0.491
+
+6. monthly correlation
+          A1 stock  A2 metal  B1 metal  T1 stock  T2 stock  T3 stock  T4 stock  T5 stock  A2 stock
+A1 stock      1.00     -0.09      0.04      0.39      0.25      0.19      0.19      0.18      0.19
+A2 metal     -0.09      1.00      0.45      0.01      0.12      0.13      0.15     -0.00      0.10
+B1 metal      0.04      0.45      1.00     -0.00      0.23      0.14      0.18     -0.04      0.20
+T1 stock      0.39      0.01     -0.00      1.00      0.35      0.24      0.28      0.15      0.21
+T2 stock      0.25      0.12      0.23      0.35      1.00      0.52      0.74      0.39      0.77
+T3 stock      0.19      0.13      0.14      0.24      0.52      1.00      0.41      0.25      0.47
+T4 stock      0.19      0.15      0.18      0.28      0.74      0.41      1.00      0.40      0.60
+T5 stock      0.18     -0.00     -0.04      0.15      0.39      0.25      0.40      1.00      0.38
+A2 stock      0.19      0.10      0.20      0.21      0.77      0.47      0.60      0.38      1.00
+independent bets among the 8 (participation ratio): 5.1

@@ -1,0 +1,49 @@
+test,strategy,zone,trades,win,avgR
+sell,A1,sell zone <0.5R above,4,75.0,-0.1
+sell,A1,0.5-1R,78,64.1,0.049
+sell,A1,>1R,129,65.1,0.061
+sell,A1,none above,400,68.0,0.088
+sell,T1,sell zone <0.5R above,152,56.6,0.137
+sell,T1,0.5-1R,164,54.9,0.038
+sell,T1,>1R,176,60.8,0.133
+sell,T1,none above,768,56.4,0.08
+sell,T2,sell zone <0.5R above,186,30.6,0.062
+sell,T2,0.5-1R,57,43.9,0.341
+sell,T2,>1R,33,27.3,0.099
+sell,T2,none above,611,36.0,0.194
+sell,T3,sell zone <0.5R above,53,49.1,0.438
+sell,T3,0.5-1R,20,45.0,0.18
+sell,T3,>1R,27,18.5,-0.554
+sell,T3,none above,124,46.0,0.473
+sell,T4,sell zone <0.5R above,125,48.8,0.108
+sell,T4,0.5-1R,62,59.7,0.16
+sell,T4,>1R,30,63.3,0.116
+sell,T4,none above,649,50.1,0.13
+sell,T5,sell zone <0.5R above,52,36.5,0.006
+sell,T5,0.5-1R,25,44.0,0.038
+sell,T5,>1R,24,58.3,0.381
+sell,T5,none above,124,54.0,0.232
+buy,A1,buy zone <0.5R below,199,70.4,0.134
+buy,A1,0.5-1R,96,67.7,0.106
+buy,A1,>1R,308,64.3,0.029
+buy,A1,none below,8,75.0,0.067
+buy,T1,buy zone <0.5R below,304,59.9,0.138
+buy,T1,0.5-1R,209,58.4,0.052
+buy,T1,>1R,730,55.1,0.075
+buy,T1,none below,17,58.8,0.241
+buy,T2,buy zone <0.5R below,47,31.9,-0.117
+buy,T2,0.5-1R,161,43.5,0.317
+buy,T2,>1R,642,32.6,0.142
+buy,T2,none below,37,45.9,0.423
+buy,T3,buy zone <0.5R below,1,0.0,-0.44
+buy,T3,0.5-1R,18,50.0,0.412
+buy,T3,>1R,182,40.7,0.28
+buy,T3,none below,23,60.9,0.543
+buy,T4,buy zone <0.5R below,151,55.0,0.213
+buy,T4,0.5-1R,173,50.9,0.133
+buy,T4,>1R,523,49.7,0.099
+buy,T4,none below,19,57.9,0.208
+buy,T5,buy zone <0.5R below,13,46.2,-0.013
+buy,T5,0.5-1R,24,50.0,0.027
+buy,T5,>1R,157,50.3,0.229
+buy,T5,none below,31,45.2,0.086

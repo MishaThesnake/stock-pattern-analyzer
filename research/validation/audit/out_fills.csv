@@ -1,0 +1,11 @@
+id,test,n,R,lo90,hi90,p0
+A1,as tested,601,0.081,0.0205,0.1401,0.0148
+A1,limit fills only if the price goes 0.01 ATR below it,589,0.0715,0.0088,0.1313,0.0312
+A1,limit fills only if the price goes 0.02 ATR below it,584,0.0706,0.0079,0.1309,0.031
+A1,limit fills only if the price goes 0.05 ATR below it,546,0.0493,-0.0124,0.1125,0.0988
+A1,limit fills only if the price goes 0.1 ATR below it,515,0.0411,-0.0245,0.1061,0.1405
+A1,limit fills only if the price goes 0.2 ATR below it,460,-0.005,-0.0725,0.0609,0.5372
+A1,"bought at the next open, no limit order",1218,0.0459,0.0049,0.0854,0.0318
+A1,"orders placed for the free places only, before knowing which fill",586,0.0833,0.021,0.144,0.013
+A1,"signals a day: median 1, highest 13; share of days with more than 8: 0.003",1924,,,,
+A1,"all together: 0.1 ATR trade-through, double spread, 0.1 ATR stop slip",515,0.0132,-0.0542,0.0794,0.3625

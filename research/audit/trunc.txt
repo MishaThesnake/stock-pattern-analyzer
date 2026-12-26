@@ -1,0 +1,20 @@
+2012-05-17 market line max diff 0.0 market flag diffs 0 rank diffs 0
+2018-11-07 market line max diff 0.0 market flag diffs 0 rank diffs 0
+2021-02-10 market line max diff 0.0 market flag diffs 0 rank diffs 0
+2024-08-21 market line max diff 0.0 market flag diffs 0 rank diffs 0
+       signals  signal diffs  trades  trade diffs  stop/trigger diffs
+LUK       3694             0    2889            0                   0
+LAW      27088             0   12924            0                   0
+KULL     75408             0   19935            0                   0
+VCP     899064             0   77091            0                   0
+KELL     79368             0   20410            0                   0
+PIVOT     7376             0    5916            0                   0
+SHORT    34174             0   25900            0                   0
+S0 XAUUSD False signals 813756 diffs 0
+S0 XAUUSD True signals 542970 diffs 0
+S0 EURUSD False signals 604692 diffs 0
+S0 EURUSD True signals 678894 diffs 0
+S0 GBPUSD False signals 721464 diffs 0
+S0 GBPUSD True signals 518328 diffs 0
+S0 USDJPY False signals 864144 diffs 0
+S0 USDJPY True signals 635214 diffs 0

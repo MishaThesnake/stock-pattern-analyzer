@@ -1,0 +1,319 @@
+41 Liquidity Effect In Stocks -2/57 2016
+610 XAUUSD Volatility Squeeze Breakout Strategy 89/45 2026
+47 ROA Effect within Stocks 8/15 2018
+125 Pre-Holiday SPY Drift Capture 1/6 2018
+687 Gold Miner 848/56 2026
+310 Large-Cap Low-Volatility Long Basket 9/16 2018
+295 Quality-Yield Low-Vol Equity-UST Strategy 1/27 2020
+211 Puppies of the Dow Value-Income Tilt 14/23 2019
+497 Daily momentum ETF rotation with volatility regime f 43/56 2026
+381 Regime-Gated Stationary ETF Mean Reversion -1/43 2019
+438 Value Premium NCO Diversified Portfolio 7/10 2026
+363 Mega-Cap Top RD Spend Strategy 12/33 2026
+409 ValueMomentum Clustered MinimumVariance US Equity 12/11 2026
+396 Long-Only US Earnings Drift Portfolio 24/31 2026
+356 Large-Cap Volatility-Adjusted Momentum Rotation 6/22 2026
+693 Cross-Asset Divergence A Look-Ahead Caution 23/15 2026
+194 Monthly Momentum Sector Rotation with Regime Filter 7/26 2017
+452 US Large-Cap Hierarchical Risk Parity 11/18 2026
+275 Cross-Commodity 20-Day Donchian Breakouts 2/38 2020
+148 Turn-of-Month SPY Long Strategy 3/10 2018
+664 Denoised Hierarchical Risk Parity Momentum 10/12 2026
+571 Gold NY Session Trend Breakout 17/13 2026
+433 US Momentum with Trend Filter HRP 9/12 2026
+12 Dual Thrust Trading Algorithm -8/60 2018
+761 Annual Value Quality Top 50 5/19 2026
+132 Weekend Gold Carry Gap Long Strategy 2/15 2019
+515 VWAP Order Flow Momentum 13/20 2026
+411 Short Volatility Overbought Mean Reversion Shorts 34/54 2020
+360 Daily RSI-Regime Tactical Rotation -26/85 2026
+299 RSI-Triggered Risk Rotation EquitiesVolatility 40/24 2026
+20 Overnight Anomaly 7/19 2018
+261 Monthly Momentum Rotation with Breadth Defense 4/19 2017
+312 High-ROE Large-Cap Quality Basket 7/26 2022
+702 Gold Miner - Remediated Variant 14/31 2026
+387 ETF Stacked EMA 10/18 2026
+308 SPY Constituents Momentum with Regime Filter 5/18 2017
+470 Cross-Sectional Momentum Hierarchical Risk Parity 18/16 2026
+53 EMA Crossover Trailing Stop 14/39 2025
+296 Pre-Earnings RSI-Gated Breakout Drift 4/15 2019
+207 Thursday Risk-On TMF via SPY Filter -7/57 2022
+412 PCA Residual Mean Reversion Shorts 8/60 2019
+279 From Research To Production: Stationary Processes an 1/43 2019
+520 Macro Inflation Regime Rotation Strategy 10/20 2026
+421 Large-Cap Momentum With Volatility Targeting 16/26 2026
+49 VIX Predicts Stock Index Returns 2/42 2019
+195 Volatility-Scaled Multi-Asset Time-Series Momentum R 6/21 2026
+391 Weekly ML Treasury Curve Rotation 1/23 2019
+355 Momentum-driven strategy 11/10 2026
+117 Month-End Seasonal Long-Bond TLT Strategy 18/17 2024
+538 Monthly Large Cap Mean Reversion 16/44 2026
+425 Event-Regime Earnings Drift Forecaster -3/17 2022
+745 ML Momentum US Long Equity 6/37 2026
+257 Deep Value Small-Cap Annual Screen 0/55 2019
+358 Risk-Adjusted Momentum Compounder Rotation Strategy 7/26 2026
+258 Short-Term ETF RSI Mean Reversion 0/7 2020
+24 Small Capitalization Stocks Premium Anomaly -25/85 2018
+303 Value-Quality Uptrend Mean-Reversion Rebounds 0/0 2019
+371 Daily VIX Regime-Switching Volatility Carry-Hedge 0/0 2026
+98 Congressional Buys Volatility-Targeted Long Portfoli 0/0 2024
+285 US Large-Cap Momentum Crowding-Controlled 0/53 2026
+367 Factor-Neutral Residual Mean Reversion Arb 15/39 2026
+500 Weekly Momentum Rotation Strategy in SP500 -1/14 2026
+339 Short expensive liquid stocks in downtrends -3/38 2021
+357 Long-Only Risk-Adjusted Momentum Rotation 17/31 2026
+133 Daily 20-Day Donchian Breakout Trend Following 5/43 2022
+652 The MAX Effect with VIX-Based Leverage Scaling 9/6 2026
+703 Momentum Strategy Shows No Edge 21/24 2026
+100 Weekly Covariance-Reoptimized Diversified Risk Premi 5/17 2024
+713 Equity Momentum and FX Carry 14/25 2026
+621 Concentrated Asset Momentum Rotation Strategy 38/26 2026
+704 Quality Value Trend Long Equity 12/33 2026
+369 Sector Dual Momentum With Regime Filter 3/18 2026
+768 Dual MA Trend Following on DJIA 8/23 2026
+165 Monthly Dual Momentum with Defensive Switch 8/36 2021
+319 Multi-Asset Daily Trend Breakout Momentum 1/23 2017
+377 Dual-Momentum SPYTLT Risk Regime Switch 11/25 2026
+370 Large-Cap Momentum Trend Pullbacks 2/15 2026
+169 Daily SPY Range-Asymmetry Classifier 9/25 2021
+675 Volatility-Adjusted Large-Cap Momentum Rotation 6/34 2026
+145 META MACD Zero-Cross Momentum Timing 16/46 2018
+505 Bullish ETF Oversold Rebound Strategy 3/9 2026
+254 Positive Earnings Surprise Drift Long-only 16/24 2019
+329 Monthly US Long Quality-Value-Size Tilt -7/36 2019
+333 Risk-Adjusted Momentum ETF Rotation Strategy 14/24 2026
+178 Volatility-Filtered ETF Pullback Mean Reversion 2/26 2023
+643 Concentrated Large Cap Momentum Strategy 49/61 2026
+410 All Weather 17/8 2026
+427 VIX-Regime Tactical Allocation with ML Overlay 8/18 2026
+341 Low PE Illiquid Value Tilted 10-Stock Portfolio 2/49 2019
+48 January Barometer 14/19 2016
+128 SPY Trend Filter IEF Defense 6/31 2018
+695 Trend-pullback system with rare signals 7/22 2026
+569 Datacore Momentum Top 3 22/83 2026
+68 VIX-Ranked Conditional SPY Put Hedge 8/27 2025
+141 AAPL Lower-Low Breakout Reversal Momentum 0/32 2019
+390 Large-Cap Tactical Trend Momentum Strategy 13/18 2026
+217 Quarterly US REIT Momentum Rotation Strategy 0/32 2018
+104 Topological Regime-Switching SPY Stress Strategy 6/26 2024
+454 Macro-Regime EquityGold with ML Overlay 12/17 2026
+399 HMM-WJ Regime Filter 9/22 2026
+84 SPY vs. SPY 12/18 2024
+213 Equal-Weight AI Compute Leaders Basket 35/50 2026
+301 Dual Moving Average SPY Trend Strategy 5/29 2019
+752 Fundamental Momentum and Term-Spread Timing 10/25 2026
+142 Quarterly SPYAGG Relative Momentum Switch 2/27 2018
+25 Paired Switching 2/28 2018
+144 Hourly Stochastic Oversold SPY Reversion 11/26 2021
+287 Adaptive Treasury ETF Curve Rotation 2/7 2019
+493 Multi-Asset Dual Momentum Rotation 12/16 2026
+756 Adaptive Momentum Quality Rotation 10/27 2026
+498 Leveraged Nasdaq Momentum Volatility Hedge 3/72 2026
+757 Regime-Based Multi-Asset Downside Protection 9/19 2026
+545 SOXL strategy 7/68 2026
+765 HMM-LSTM Regime Alpha Strategy 11/42 2026
+529 Multi-Model Tactical ETF Rotation 504 with Velocity  177/37 2026
+653 LPPLS for Bubbles in Speculative Markets 20/51 2026
+343 High Book-to-Market High F-Score Quality Value 14/27 2023
+622 Fractal Momentum Rotation 14/27 2026
+175 Monthly Momentum-Volatility Cross-Asset Rotation 0/37 2017
+509 Top QQQ Leaders Rotation Strategy 14/44 2026
+401 Regression Momentum ETF Rotation Strategy 17/14 2026
+283 Quality-Value Large-Cap HRP Risk Parity 5/21 2026
+681 Large-Cap Momentum with Exposure Control 18/56 2026
+225 Global Equity Momentum with Treasury Risk-Off 2/36 2019
+623 SPY TRIX Momentum Rotation Strategy 41/50 2026
+758 Weekly Rebalanced Tech Sector Basket 25/35 2026
+334 Annual US Large-Cap Quality Moat Screen 15/34 2026
+670 Inverse Volatility Tech Gold Parity 24/51 2026
+345 Large-Cap US Momentum Rotation Strategy 23/56 2018
+570 Large-cap momentum with trend overlay enhanced 12/56 2026
+137 Weekly Relative-Volatility Regime Switching Allocati -7/77 2020
+732 Defensive Cross-Asset Momentum 10/17 2026
+662 Systematic Multi-Asset Volatility Harvesting Strateg 8/27 2026
+507 Tech Momentum Profit Rotation 18/37 2026
+146 Levered Risk-Balanced Macro Diversifier Portfolio 2/35 2020
+449 Value-Quality Stocks with News Sentiment 6/22 2026
+575 Dual Moving Average Strategy 4/22 2026
+471 Pairwise Momentum with Nasdaq Risk-Off Filter 16/34 2026
+616 Universe Momentum 36/37 2026
+466 Monthly Mega-Cap Momentum Regime Rotation -2/53 2026
+711 DCA SPYx3 ForNone MaxDD Volatility Panic Switch Tren 4/50 2026
+375 Regime-Aware Multi-Sleeve TrendMean Reversion 5/11 2026
+690 Trend-Gated Daily Mean Reversion Strategy 13/23 2026
+376 Regime-Aware Multi-Sleeve Trend-Mean Reversion 5/11 2026
+576 Volatility Scaled Residual Momentum Strategy 16/31 2026
+584 Silk Road Elite 9/36 2026
+539 testing 18/35 2026
+671 Sizing Market Exposure With Aggregate Sales Growth 11/36 2026
+373 Dual-Momentum Oversold ETF Snapback Strategy 9/12 2026
+159 Large Cap Drift Dispersion 27/14 2026
+224 Post-Earnings Selloff Mean-Reversion Reversal 6/17 2020
+328 From Research to Production: Mean Reversion -4/32 2019
+286 Multi-Asset Trend With Mean-Reversion Entries -2/52 2018
+680 All Weather Asset Allocation Alpha 9/18 2026
+640 Regime-Gated Core Momentum With Capped Offensive Sle 11/18 2026
+147 Global Trend-Following Tactical Allocation Strategy 3/17 2020
+667 Tiered Leveraged Tech Trend Strategy 9/8 2026
+567 SP500 Equal Weight Momentum Strategy 21/24 2026
+659 Large Cap Pullback Mean Reversion 22/26 2026
+32 Book-to-Market Value Anomaly 10/17 2017
+536 Dual-Engine Leveraged Rotation and Momentum 115/40 2026
+609 Risk Adjusted Momentum with Monte Carlo Portfolio Op 37/14 2026
+478 Quantum Walk BQP Mid Cap Macro 18/72 2026
+457 Volatility-Targeted Trend and Defensive Rotation 45/53 2026
+269 Volatility-Gated Mega-Cap Momentum Rotation 15/28 2026
+517 Tactical Sectors and Precious Metals 15/12 2026
+472 Weekly QQQ Kelly Momentum Leaders 31/69 2026
+620 Dual Momentum ETF Rotation 21/39 2026
+444 Value-Quality with Trend Risk Control 5/26 2026
+243 Monthly Momentum Stocks TLT Risk-Off Filter 4/57 2018
+747 Volatility-Weighted Time-Series Momentum 4/7 2026
+683 Harvesting the Volatility Risk Premium With a Dual V 11/28 2026
+750 Daily VRP on VIX ETNs 11/28 2026
+276 Cross-Asset Momentum Rotation Vol-Scaled 6/22 2022
+682 VIX Dual-Signal Premium 11/28 2026
+537 Monthly Sector-Neutral Large-Cap Momentum Strategy 5/75 2026
+734 Deep Discount ETF Mean Reversion 1/2 2026
+705 Momentum Rotation with Profit-Taking 34/25 2026
+592 Large-Cap Momentum With Risk Controls 5/75 2026
+109 Monthly Liquid LowPE Value Screen -9/54 2024
+562 Hourly SPY moving average crossover 10/14 2026
+730 US Equity Sector Momentum Rotation -4/49 2026
+479 Regime-Adaptive MegaCap Trend-MeanReversion LS 42/44 2026
+205 Monthly Dual-Momentum Rotation with Bond Defense 15/47 2021
+226 Cross-Asset Time-Series Momentum Volatility-Weighted 7/17 2020
+244 Liquid Small-Cap Tilt Equal-Weight Top-Traded -22/74 2021
+511 Short-Term Equity Momentum Trend Following 14/42 2026
+694 AO Divergence Single-ETF Edge 13/31 2026
+746 Cross-Asset Time-Series Momentum Strategy 3/11 2026
+715 Monthly Composite Factor Long-Only Equity 13/22 2026
+241 US Small-Cap Value Size Tilt 13/30 2023
+560 Multi-Asset Momentum With Volatility Overlay 5/18 2026
+228 Long SPY VIX-Ranked Put Overlay 7/26 2020
+245 Tech Momentum Winner Rotation 16/58 2026
+712 DCA 18/20 2026
+96 High Conviction Sleeve 31/26 2026
+629 Multi-Sleeve Momentum Breadth Regime Strategy 62/41 2026
+400 Volatility-Penalized Sector Momentum Rotation 6/53 2026
+760 Large-Cap Momentum Rotation Defensive Strategy 9/25 2026
+568 Adaptive Multi-Sleeve Equity Volatility Harvester -8/40 2026
+615 VAA Risk-Adjusted Momentum Rotation 30/15 2026
+739 Bollinger Squeeze Breakout Strategy 29/34 2026
+558 Mega-Cap Top 3 Momentum Rotation Strategy 20/35 2026
+597 Regime-Adaptive US Large-Cap Momentum 25/43 2026
+600 Regime-adaptive momentum with dynamic risk managemen 22/43 2026
+618 Large-Cap Momentum Rotation 24/26 2026
+598 US Sector Neutral Momentum Strategy 20/43 2026
+473 VIX-Regime Risk-OnOff Equity Strategy 15/22 2026
+561 Da Ma 6/35 2026
+630 Tactical Multi-Alpha Equity Growth Strategy 52/31 2026
+18 Asset Class Momentum 8/19 2018
+607 US Large Cap Momentum Strategy 28/44 2026
+485 Risk-Regime Sector Rotation With Hedge 2/22 2026
+646 Large and Mid-Cap Equity Momentum 18/47 2026
+619 Leveraged Momentum with a Gold Hedge 23/56 2026
+688 Cross-Sectional Risk-Adjusted Momentum Rotation Stra 64/47 2026
+549 Adaptive Nasdaq Regime Rotation - Long Only Cash 44/27 2026
+340 Daily SPY Momentum Rotation Defensive Hedge -8/72 2023
+389 TQQQ RSI Exhaustion Risk-Off Rotation 8/18 2026
+44 TQQQ Kinetic Fortress 8/25 2025
+442 Trend-Filtered Mean-Reversion Pullback Entries 4/17 2026
+45 The Kinetic Titan 13/64 2025
+19 Sector Momentum 9/20 2018
+489 VWAP Trend Rotation Equity-Defensive Regimes 12/43 2026
+627 Large Cap Momentum Reversal Strategy 21/30 2026
+528 VectorHarvestAI 15/33 2026
+413 Large-Cap Uptrend Volatility Contraction Breakouts 21/20 2026
+755 Multi-Model Tactical ETF Rotation with overlays 127/28 2026
+751 Dynamic Volatility Risk Premium Harvest 6/33 2026
+586 Cross-Asset Trend Following Strategy 10/31 2026
+474 VIX-Regime Equity Risk-Premia Allocator 16/22 2026
+605 Moving Average Crossover Trend Strategy 10/31 2026
+431 Regime-Switching Nasdaq Momentum Defensive Rotation 15/35 2026
+139 US Style-Size Momentum Rotation Pairtrade -1/12 2018
+697 Retired Donchian Breakout Trend System 20/42 2026
+35 Momentum and Style Rotation Effect -1/12 2018
+209 Seasonal Consumer Cyclical Rotation Strategy 6/32 2020
+601 Dual-Sleeve Regime Momentum Mean-Reversion 30/42 2026
+481 AI Infrastructure Growth Momentum Strategy 19/56 2026
+707 Monthly Rebalanced Value-Momentum Equity Strategy 31/32 2026
+531 Large Cap Momentum Breadth Gated with T Bill Cash Sw 16/43 2026
+553 LARGE CAP 16/43 2026
+612 Institutional Mega-Cap Sharpe Rotation Inertia Filte 26/19 2026
+679 Thematic ETF Relative Strength Momentum 13/14 2026
+608 Tech-Defense Rotator 78/28 2026
+563 Denoised Risk Model Trend Overlay 9/15 2026
+754 Multi-Asset Rotation with Volatility Targeting 36/23 2026
+40 Momentum Effect In Country Equity Indexes 10/25 2018
+482 AI Infra Momentum Rotation Gold Hedge 14/60 2026
+602 Multi-sleeve global equity momentum reversal 21/24 2026
+402 Dual-Engine Trend Rotation With Volatility Overlay 18/28 2026
+172 SPY Overnight Gap Mean-Reversion Reversal 0/15 2021
+34 Accrual Anomaly -2/17 2018
+108 Adaptive Long-Only SPY Factor Tilt 6/46 2024
+626 Path Signture Strat 11/11 2026
+242 Premarket Tech News Sentiment Drift Strategy -4/44 2019
+617 Hybrid Model 20/17 2026
+628 Multi-Sleeve Diversified Equity Alpha Strategy 25/25 2026
+717 Dual-Regime Tech Momentum Rotation 17/39 2026
+395 Kijun ATR Dip buyer 31/55 2026
+324 Morning Glory 6/16 2026
+445 Two-Sleeve Mean Reversion Momentum 3/16 2026
+218 210-Day SMA Trend-Following ETF Overlay 3/31 2019
+480 Daily Tactical Equity Trend Defense 18/14 2026
+625 Dual Momentum Regime Rotation Strategy 13/25 2026
+476 Sector-Neutral Large-Cap Trend Momentum 16/27 2026
+65 TSLA Long Momentum Trend Confirmation 6/40 2025
+284 Linear Alpha Squeeze 87/29 2026
+212 Volatility-Targeted Multi-Asset Trend Momentum 21/26 2026
+691 Failed ML Equity Trend Strategy 5/10 2026
+126 Long-Only SPY Tactical Drawdown Stopout 7/16 2020
+294 Late-Day RSI Mean Reversion Crash Hedge 3/22 2026
+17 Asset Class Trend Following 3/30 2018
+332 Daily-Rebalanced Tech GapDrift Classifier -1/19 2020
+614 Risk Parity Trend Following 44/19 2026
+189 Long-only QQQ trend with trailing stop 12/16 2021
+613 Multi-Regime Hedged Momentum Rotation Strategy 32/17 2026
+239 Long-Only Squeeze Breakout Trend-Following 61/24 2026
+202 RSI Overbought Continuation Above SMA 5/39 2026
+203 Daily Large-Cap Tech Momentum Trend-Following 5/39 2024
+91 Asymmetric Volatility Adjusted Gold Momentum Alpha 28/19 2026
+735 Two-sleeve equity momentum value hedge 4/36 2026
+733 Momentum Rotation with Macro Overlay -1/12 2026
+692 US Equity Momentum Breakout Strategy 8/7 2026
+744 Regime-Gated Tech Pullback Breakout Strategy -8/35 2026
+394 Mag7 Momentum LEAPS Overlay Balanced Core with crash 0/0 2026
+28 Turn Of The Month In Equity Indexes 0/19 2018
+150 Daily Vol-Scaled Risk Parity Trend Tilted ETFs -5/50 2020
+181 Daily Vol-Targeted Levered SPY Allocation 32/36 2026
+182 Defensive SPYGLD dual momentum rotation 20/36 2026
+193 Hurst Powered DCA 13/29 2026
+206 Adaptive Volatility-Targeted SPYTLT Risk Parity 1/33 2017
+208 Dow 30 Short-Term Alpha Rotation 6/41 2018
+214 Weekly High-Beta Tech Momentum Rotation 71/57 2026
+227 200MA Trend Rotation SSO vs SHY 6/31 2020
+250 Hurst-Persistence Moving-Average Equity Trend Strate 25/22 2026
+270 Monthly Cross-Asset Relative Strength Min-Variance A 7/25 2021
+307 Mega-Cap Tech Mean Reversion Breakout Exits 22/37 2020
+309 Value-Quality Dividend FCF Reversal Longs 0/0 2017
+366 Canary Momentum Regime Switch Rotation 4/16 2022
+372 Short-Term Oversold Snapback Mean Reversion 11/16 2026
+383 Defensive Dual Momentum SPYTLT Rotation 14/41 2026
+392 Defensive Bond Rotation with Trend Filter 1/9 2021
+393 US Equity Momentum Rotation Filter 3/47 2021
+407 Cross-Sectional Momentum with Trend Filter -26/91 2020
+408 Quality and Momentum Low Vol 13/22 2026
+426 Daily cross-asset momentum winner rotation 12/37 2026
+446 Long-Only Liquid Equities Tail-Risk Optimized 12/52 2021
+477 Nasdaq Top30 Denoised Min-Variance Basket 4/33 2026
+491 Adaptive Sector-Relative Alpha Strategy 3/29 2026
+504 Multi-Model Tactical ETF Rotation 197/37 2026
+551 TQQQ Opening Momentum Breakout Strategy 32/35 2026
+599 Dynamic Hedged Sector-Neutral Momentum 22/43 2026
+611 Nasdaq Trend Volatility Defensive Rotation 10/32 2026
+624 Low Volatility SP 500 Accumulator 11/21 2026
+641 Nasdaq 100 Volatility Targeting Strategy 10/25 2026
+651 Lazy Prices With Sharpe Optimization 0/0 2026
+655 ML Volatility Targeting Regime Rotation 6/36 2026
+665 Cross-Asset ETF Momentum with a Correlation-Based Sh 0/31 2026

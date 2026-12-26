@@ -1,0 +1,53 @@
+       id  real                                      twin  twin_R    sd  edge     p
+ A1 stock 0.081                         any day (builder)  -0.010 0.018 0.091 0.000
+ A1 stock 0.081                  market above its 200-day  -0.010 0.018 0.091 0.000
+ A1 stock 0.081               own price above its 200-day  -0.014 0.019 0.095 0.000
+ A1 stock 0.081             same trend filter, no trigger  -0.019 0.018 0.100 0.000
+ A1 stock 0.081 same trend filter and limit order, no RSI  -0.017 0.021 0.098 0.000
+ A1 stock 0.081             any day, with the limit order  -0.008 0.024 0.089 0.000
+       T1 0.089                         any day (builder)  -0.018 0.027 0.106 0.000
+       T1 0.089                            up-market days  -0.015 0.028 0.103 0.000
+       T1 0.089              up-market days, leader names  -0.003 0.030 0.091 0.000
+       T1 0.089                     same days, any member   0.007 0.015 0.081 0.000
+       T1 0.089                   same days, leader names   0.070 0.011 0.019 0.033
+       T2 0.172                         any day (builder)  -0.006 0.010 0.178 0.000
+       T2 0.172                            up-market days   0.013 0.015 0.159 0.000
+       T2 0.172              up-market days, leader names   0.107 0.022 0.065 0.003
+       T2 0.172                     same days, any member   0.018 0.018 0.153 0.000
+       T2 0.172                   same days, leader names   0.101 0.022 0.071 0.000
+       T3 0.315                         any day (builder)   0.027 0.099 0.288 0.003
+       T3 0.315                            up-market days   0.035 0.097 0.280 0.003
+       T3 0.315              up-market days, leader names   0.105 0.113 0.210 0.033
+       T3 0.315                     same days, any member   0.090 0.094 0.225 0.010
+       T3 0.315                   same days, leader names   0.178 0.099 0.137 0.080
+       T4 0.128                         any day (builder)   0.004 0.028 0.125 0.000
+       T4 0.128                            up-market days   0.025 0.028 0.104 0.000
+       T4 0.128              up-market days, leader names   0.050 0.027 0.079 0.000
+       T4 0.128                     same days, any member   0.026 0.026 0.102 0.000
+       T4 0.128                   same days, leader names   0.057 0.021 0.071 0.003
+       T5 0.174                         any day (builder)  -0.002 0.049 0.175 0.000
+       T5 0.174                            up-market days   0.001 0.055 0.173 0.000
+       T5 0.174              up-market days, leader names   0.044 0.069 0.130 0.030
+       T5 0.174                     same days, any member  -0.004 0.049 0.178 0.000
+       T5 0.174                   same days, leader names   0.008 0.055 0.166 0.000
+       T5 0.174 any 2%+ rise after a report (928 of them)   0.100 0.056 0.073 0.117
+ A2 metal 0.488                         any day (builder)   0.079 0.150 0.409 0.000
+ A2 metal 0.488                  market above its 200-day   0.192 0.169 0.296 0.027
+ A2 metal 0.488               own price above its 200-day   0.165 0.154 0.323 0.017
+ A2 metal 0.488             same trend filter, no trigger   0.368 0.184 0.120 0.273
+ B1 metal 0.124                         any day (builder)   0.008 0.057 0.116 0.023
+ B1 metal 0.124                  market above its 200-day   0.054 0.062 0.070 0.140
+ B1 metal 0.124               own price above its 200-day   0.027 0.061 0.097 0.067
+ B1 metal 0.124             same trend filter, no trigger   0.053 0.062 0.072 0.113
+ A2 stock 0.156                         any day (builder)   0.085 0.053 0.071 0.073
+ A2 stock 0.156                  market above its 200-day   0.142 0.063 0.014 0.437
+ A2 stock 0.156               own price above its 200-day   0.088 0.059 0.069 0.133
+ A2 stock 0.156             same trend filter, no trigger   0.003 0.049 0.153 0.000
+ A3 index 0.136                         any day (builder)  -0.006 0.043 0.143 0.003
+ A3 index 0.136                  market above its 200-day   0.001 0.041 0.136 0.000
+ A3 index 0.136               own price above its 200-day  -0.010 0.039 0.146 0.000
+ A3 index 0.136             same trend filter, no trigger  -0.017 0.031 0.153 0.000
+A2 crypto 0.181                         any day (builder)   0.055 0.094 0.126 0.090
+A2 crypto 0.181                  market above its 200-day   0.006 0.089 0.175 0.037
+A2 crypto 0.181               own price above its 200-day   0.010 0.096 0.171 0.027
+A2 crypto 0.181             same trend filter, no trigger   0.050 0.093 0.131 0.093

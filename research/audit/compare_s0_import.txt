@@ -1,0 +1,8 @@
+import mine 7202 0.005045488456461558 his 7202 gross 0.0048586193059881435 net 0.0048586193059881435 shared 7202 same R 7046 same exit bar 6466 only mine 0 only his 0
+differences by my exit reason {'time': 156} mean gap 0.008263381989074272 max 0.6820316037848215
+Empty DataFrame
+Columns: [sym, side, entry_date, exit_date, exit_date_h, why, R, gross]
+Index: []
+Empty DataFrame
+Columns: [sym, side, entry_date, why, R, gross]
+Index: []

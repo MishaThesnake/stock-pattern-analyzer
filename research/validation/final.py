@@ -1,0 +1,10 @@
+"""Verdicts after the independent review. -> reports/validation/final.csv"""
+import pandas as pd
+D = pd.read_csv('reports/validation/summary.csv'); f = pd.read_csv('reports/validation/fair_twin.csv').set_index(['id', 'cls']).fair_p
+REVIEW = {('A1', 'stock'): ('PAPER TEST', 0.), ('T1', 'stock'): ('PAPER TEST', 3.3), ('T4', 'stock'): ('PAPER TEST', .3), ('T2', 'stock'): ('WATCH ONLY', .3), ('T3', 'stock'): ('WATCH ONLY', 8.), ('T5', 'stock'): ('WATCH ONLY', 11.7), ('A2', 'metal'): ('WATCH ONLY', 27.3), ('B1', 'metal'): ('REJECTED', 11.3)}          # audit/report.md: verdict, share of fair random sets that did as well
+ORDER = [('A1', 'stock'), ('T1', 'stock'), ('T4', 'stock'), ('T5', 'stock'), ('T3', 'stock'), ('T2', 'stock'), ('A2', 'metal')]          # more of the reviewer's checks passed, then the smaller chance of luck against the Nasdaq on the same days
+D['before_review'] = D.verdict; D['fair_p'] = [max([x for x in (f.get(k), REVIEW.get(k, (0, None))[1]) if x is not None and x == x], default=float('nan')) for k in zip(D.id, D.cls)]
+D['final'] = [REVIEW.get(k, (v,))[0] for k, v in zip(zip(D.id, D.cls), D.verdict)]; worst = D[['twin_p', 'fair_p']].max(axis=1); D['m8'] = worst < 5
+D['failed'] = [' '.join(m for m in (f'm{i}' for i in range(1, 11)) if not bool(r[m])) if r.trades >= 30 else '' for _, r in D.iterrows()]; D['marks'] = [10 - len(x.split()) if x or n >= 30 else float('nan') for x, n in zip(D.failed, D.trades)]
+D['order'] = [ORDER.index(k) if k in ORDER else 99 for k in zip(D.id, D.cls)]; D['g'] = D.final.map({'PAPER TEST': 0, 'WATCH ONLY': 1, 'REJECTED': 2, 'TOO FEW': 3}); D = D.sort_values(['g', 'order', 'marks', 'R'], ascending=[True, True, False, False]).drop(columns=['g', 'order', 'verdict']).reset_index(drop=True); D.insert(0, 'rank', D.index + 1); D.to_csv('reports/validation/final.csv', index=False)
+if __name__ == '__main__': print(D[['rank', 'id', 'name', 'cls', 'trades', 'R', 'marks', 'failed', 'fair_p', 'before_review', 'final']].round(3).to_string(index=False)); y = D[~D.id.str.startswith('T')]; print(y.groupby('id').final.agg(set).astype(str).value_counts().to_string())

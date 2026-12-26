@@ -1,0 +1,533 @@
+{
+ "week": [
+  {
+   "title": "Mon 21 Dec",
+   "lines": [
+    "Anthropic joins the Nasdaq-100 index.",
+    "Volkswagen: the union committee votes on whether to recommend strikes.",
+    "SpaceX: backup day for the Starship test flight planned for Sunday."
+   ]
+  },
+  {
+   "title": "Tue 22 Dec, 15:00 UTC",
+   "lines": [
+    "US consumer confidence."
+   ]
+  },
+  {
+   "title": "⚠️ Wed 23 Dec, 13:30 UTC: the big one",
+   "lines": [
+    "US PCE inflation (the number the Fed watches), final Q3 growth and factory orders. One preview expects core PCE +0.2% for the month.",
+    "🔮 Higher, say 0.3%+: more fear of rate rises, usually bad for tech and growth shares.",
+    "🔮 As expected or lower: relief is more likely.",
+    "We have not tested how big these moves are."
+   ]
+  },
+  {
+   "title": "Thu 24 Dec",
+   "lines": [
+    "US jobless claims. US shares close early: 18:00 UTC on Thursday."
+   ]
+  },
+  {
+   "title": "Fri 25 Dec",
+   "lines": [
+    "US market closed."
+   ]
+  },
+  {
+   "title": "After that",
+   "lines": [
+    "Around Sat 2 Jan: Tesla deliveries. Analysts expect about 477,000.",
+    "Thu 7 Jan: Volkswagen and the union talk again.",
+    "Thu 14 Jan: JPMorgan opens the US earnings season."
+   ]
+  },
+  {
+   "title": "Background",
+   "lines": [
+    "The Fed raised rates on 9 Dec to 4.00-4.25%, and its median forecast for the end of 2027 is 4.6%.",
+    "Year-end pattern, our data: from about 20 Dec to the second trading day of January the S&P 500 rose in 14 of 21 years, +0.8% on average, worst -2.5%. A normal stretch that long rises 62% of the time, so the edge is small."
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "CHIPS AND AI",
+   "items": [
+    {
+     "sym": "NVDA, AMD",
+     "fact": "Up 11% and 22% this week (our prices), after reports that the US is open to selling more chips to China.",
+     "could": "An official deal would support them. A denial or tougher export law could take much of the jump back."
+    },
+    {
+     "sym": "AVGO",
+     "fact": "Beat forecasts on 9 Dec. AI chip sales +245%, and its 2027 AI sales target rose to $125B from $115B. Up 12% this week.",
+     "could": "Strong numbers are already public. The same China and AI spending news now moves it."
+    },
+    {
+     "sym": "ASML",
+     "fact": "A US bill could limit its sales to China. ASML warned about it, and reports disagree on where the bill stands.",
+     "could": "Bill passes: bad for ASML. Bill stalls: relief."
+    },
+    {
+     "sym": "ARM",
+     "fact": "Up 24% this week on the China hopes.",
+     "could": "Same as NVDA: it depends on what is really agreed."
+    },
+    {
+     "sym": "QCOM",
+     "fact": "Up 9% this week with the chip group. No big company news found.",
+     "could": "Follows the group."
+    },
+    {
+     "sym": "INTC",
+     "fact": "Several brokers cut their price targets on weak PC demand. It fell 29% after its last report.",
+     "could": "The 28 Jan report is the next real test."
+    },
+    {
+     "sym": "CSCO",
+     "fact": "Up 35% in a month on AI orders and demand for quantum-safe security.",
+     "could": "After such a run, small disappointments can hurt more."
+    },
+    {
+     "sym": "IBM",
+     "fact": "Up 21% in a month on quantum-safe encryption news. Two banks have $300 targets.",
+     "could": "Excitement can fade before sales show up. The report on 27 Jan is the check."
+    }
+   ]
+  },
+  {
+   "title": "BIG TECH AND SOFTWARE",
+   "items": [
+    {
+     "sym": "TSLA",
+     "fact": "Merger talks with SpaceX ended on 7 Dec. Robotaxi service in Round Rock, Texas, was paused after a crash on 15 Dec. Up 13% this week.",
+     "could": "Deliveries due 2 Jan: above about 477,000 helps, below hurts."
+    },
+    {
+     "sym": "AAPL",
+     "fact": "Signed an $8.5B deal with Micron for US-made memory, with production from 2028.",
+     "could": "Little effect on near-term profit."
+    },
+    {
+     "sym": "GOOG",
+     "fact": "The Financial Times reported that Sergey Brin is taking a bigger role.",
+     "could": "More a mood story than a profit one."
+    },
+    {
+     "sym": "MSFT",
+     "fact": "Down 11% in a month. We found no single cause.",
+     "could": "The 27 Jan report matters. It fell after 10 of its last 16 reports, though it beat forecasts each time."
+    },
+    {
+     "sym": "NFLX",
+     "fact": "Reported to have won the 2030 and 2034 World Cup rights for about $3.5B. A broker then cut its target.",
+     "could": "Higher costs worry investors. 21 Jan report is next."
+    },
+    {
+     "sym": "PLTR",
+     "fact": "Up 30% in a month. Bernstein set a $274 target, while Michael Burry is betting against it.",
+     "could": "Opinions are split, so expect big swings both ways."
+    },
+    {
+     "sym": "SNOW",
+     "fact": "Sales +43% and a higher sales forecast on 2 Dec, but profit missed. The shares then fell.",
+     "could": "Growth is strong but the price already expects a lot."
+    },
+    {
+     "sym": "BABA",
+     "fact": "AI cloud sales +53%, but cash flow was negative and profit missed. Down 4% this week.",
+     "could": "Better cash flow would help. More US chip limits would hurt."
+    }
+   ]
+  },
+  {
+   "title": "HEALTH, PLANES AND OIL",
+   "items": [
+    {
+     "sym": "PFE",
+     "fact": "2027 outlook disappointed on 15 Dec: patents running out cost about $5B in sales. Down 7% this week.",
+     "could": "The bad news is public. New drug results could change the mood."
+    },
+    {
+     "sym": "JNJ",
+     "fact": "Its stroke-prevention drug trial missed its main goal. Down 2% this week.",
+     "could": "Other drugs have to fill the gap. 26 Jan report is next."
+    },
+    {
+     "sym": "AZN",
+     "fact": "Agreed to buy Rhythm Pharmaceuticals for up to $11.2B, paid with a bridge loan. Down 6% this week.",
+     "could": "Buyers often fall on a big deal. Approval or a better price view could reverse it."
+    },
+    {
+     "sym": "BA, GE",
+     "fact": "GE's fix for the 777X engine failed a test on 13 Dec. Boeing hit a one-year low.",
+     "could": "A working fix helps both. Another delay to the 777X would hurt Boeing most."
+    },
+    {
+     "sym": "XOM, CVX, TTE",
+     "fact": "Brent oil is near $90 after attacks on tankers.",
+     "could": "More attacks push oil and these shares up. Calm does the opposite."
+    }
+   ]
+  },
+  {
+   "title": "SHOPS, CARS, BANKS AND LUXURY",
+   "items": [
+    {
+     "sym": "NKE",
+     "fact": "Sales -11% and China -29% on 17 Dec. It kept its yearly forecast. Down 7% on Friday.",
+     "could": "No report until March, so China and tariff news lead. Weak trend for now."
+    },
+    {
+     "sym": "WMT",
+     "fact": "Started a $3B share buyback on 14 Dec.",
+     "could": "Small support. Shares are down 4% in a month."
+    },
+    {
+     "sym": "KO",
+     "fact": "Howard G. Buffett joined the board on 9 Dec.",
+     "could": "No change to profit expected."
+    },
+    {
+     "sym": "DIS",
+     "fact": "Reported to be planning several thousand job cuts. Near its highest since 2022.",
+     "could": "Lower costs can lift profit. 1 Feb report is next."
+    },
+    {
+     "sym": "GM",
+     "fact": "Promoted two executives on 15 Dec while people talk about who follows CEO Mary Barra.",
+     "could": "A surprise exit would unsettle the shares."
+    },
+    {
+     "sym": "VOWG_p",
+     "fact": "Talks on job cuts and plant closures failed on 15 Dec. Strikes are possible from 1 Jan.",
+     "could": "A strike hurts. A deal with real savings would help."
+    },
+    {
+     "sym": "JPM, BAC",
+     "fact": "JPMorgan cut its target for Bank of America to $56.50 but still likes it. Several banks expect more rate rises.",
+     "could": "Higher rates lift lending income but can raise bad loans. Reports on 14 and 15 Jan."
+    },
+    {
+     "sym": "LVMH",
+     "fact": "Barclays and Bernstein both downgraded it in the last week. Trading near a one-year low.",
+     "could": "Yearly results in late January. Weak Chinese and middle-class demand is the risk."
+    },
+    {
+     "sym": "RACE",
+     "fact": "Barclays cut its rating on 14 Dec. Down 3% this week.",
+     "could": "Luxury mood is weak. 9 Feb report is next."
+    }
+   ]
+  },
+  {
+   "title": "SPECIAL CASES",
+   "items": [
+    {
+     "sym": "MSTR",
+     "fact": "Down 35% in a month, following Bitcoin. Hit a one-year low last week.",
+     "could": "Moves with Bitcoin, only harder."
+    },
+    {
+     "sym": "GME",
+     "fact": "Sold all its Bitcoin, wants to buy eBay and filed to sell up to 600 million new shares. Down 19% in a month.",
+     "could": "Selling new shares pushes the price down. A failed eBay bid could lift it."
+    },
+    {
+     "sym": "SPCX",
+     "fact": "More insider shares can be sold two days after its next results. Starship flies this weekend.",
+     "could": "A failed flight or the share release could hurt. A clean flight could help."
+    },
+    {
+     "sym": "ANT",
+     "fact": "Joins the Nasdaq-100 on Monday. Up to 1 billion more shares can be sold by 2 Feb.",
+     "could": "Index funds must buy, then new sellers may appear. The assistant writing this is made by Anthropic, so check this one yourself."
+    },
+    {
+     "sym": "No big news found",
+     "fact": "ADS, AIRF, ALV, AMZN, BAYN, BMW, BRK.B, DBK, FDX, IBE, LMT, MBG, MCD, META, RTX, SAN, SBUX, SIE, T, V, ZM.",
+     "could": "That means we found none, not that there is none."
+    }
+   ]
+  }
+ ],
+ "dates": {
+  "ADSGn": {
+   "date": "2027-03-03",
+   "note": "reported company date"
+  },
+  "AIRF": {
+   "date": "2027-02-25",
+   "note": "estimate"
+  },
+  "ALVG": {
+   "date": "2027-02-24",
+   "note": "company calendar"
+  },
+  "BAYGn": {
+   "date": "2027-02-24",
+   "note": "company date for its yearly report"
+  },
+  "IBE": {
+   "date": "2027-02-24",
+   "note": "company calendar"
+  },
+  "SIEGn": {
+   "date": "2027-02-11",
+   "note": "company calendar"
+  },
+  "SAN": {
+   "date": "2027-02-03",
+   "note": "company calendar"
+  },
+  "BMW": {
+   "date": "2027-03-11",
+   "note": "estimate"
+  },
+  "MBG": {
+   "date": "2027-02-18",
+   "note": "estimate"
+  },
+  "FDX": {
+   "date": "2027-02-02",
+   "note": "estimate"
+  },
+  "DBKGn": {
+   "date": null,
+   "note": "late January expected, last year 29 Jan"
+  },
+  "LVMH": {
+   "date": null,
+   "note": "late January, day not given"
+  },
+  "VOWG_p": {
+   "date": null,
+   "note": "early March expected, last year 10 Mar"
+  },
+  "SPCX": {
+   "date": null,
+   "note": "not confirmed, guesses run from 19 Jan to 25 Feb"
+  },
+  "ANT": {
+   "date": null,
+   "note": "first report, not set"
+  },
+  "BRK.B": {
+   "date": null,
+   "note": "late February is usual"
+  }
+ },
+ "lessons": [
+  "On 734 past reports of these shares (since Nov 2022), the share rose the next session 53% of the time after a profit beat and 32% after a miss. So a beat is close to a coin flip.",
+  "The size of the move repeats better than its direction. Use the usual move to judge risk, not to guess up or down.",
+  "After a rise of 2%+ on the report, the next 20 trading days averaged +3.4%, against +2.1% for any 20 days. That is the small effect our new strategy uses.",
+  "A stop does not protect you from a gap. If you hold through a report, the loss can be bigger than 1%.",
+  "Your waiting buys: PLTR reports about 1 Feb, AMD about 2 Feb, CSCO about 10 Feb.",
+  "News comes from press reports, most of them second-hand. The 🔮 lines are our reading, not facts."
+ ],
+ "sources": [
+  [
+   "Week ahead, Schaeffer's",
+   "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+  ],
+  [
+   "Week ahead, CoinCentral",
+   "https://coincentral.com/the-week-ahead-us-inflation-anthropics-nasdaq-100-debut-and-santa-claus-rally-in-focus/"
+  ],
+  [
+   "Fed note, 9 Dec",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+  ],
+  [
+   "Fed rate rise, Al Jazeera",
+   "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+  ],
+  [
+   "Chip rally, Kotak Neo",
+   "https://www.kotakneo.com/news/global-markets/us-chip-stocks-rally-as-nvidia-amd-and-intel-jump-on-china-sales-hopes-and-semiconductor-index-gains/"
+  ],
+  [
+   "Broadcom, CNBC",
+   "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  ],
+  [
+   "ASML, Reuters via Investing.com",
+   "https://www.investing.com/news/stock-market-news/asml-warns-on-us-bill-that-could-curb-its-china-sales-5076495"
+  ],
+  [
+   "Intel, Yahoo Finance",
+   "https://finance.yahoo.com/quote/INTC/"
+  ],
+  [
+   "Cisco, Motley Fool",
+   "https://www.fool.com/investing/2026/12/15/cisco-beat-its-dot-com-bubble-high-in-2026-here-s-why-the-stock-is-still-a-buying-opportunity/"
+  ],
+  [
+   "IBM, 24/7 Wall St.",
+   "https://247wallst.com/investing/2026/12/09/ibm-has-jumped-16-in-a-week-as-rbc-and-bofa-lift-targets-to-300-ahead-of-thursdays-quantum-day-can-the-stock-reach-350-by-2027/"
+  ],
+  [
+   "Tesla and SpaceX talks, Bloomberg",
+   "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
+  ],
+  [
+   "Tesla deliveries preview",
+   "https://www.hkmoneyclub.com/en/2026/12/19/tesla-q4-deliveries-preview-can-tsla-stock-clear-381-72-into-2027/"
+  ],
+  [
+   "Tesla robotaxi, Yahoo Finance",
+   "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html"
+  ],
+  [
+   "Apple and Micron, CNBC",
+   "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+  ],
+  [
+   "Alphabet, TheStreet market page",
+   "https://pro.thestreet.com/stock-market-today/2026-12-18"
+  ],
+  [
+   "Netflix, Motley Fool",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/"
+  ],
+  [
+   "Palantir, 24/7 Wall St.",
+   "https://247wallst.com/investing/2026/12/01/palantir-rallies-7-as-bernstein-sets-274-target-and-stifel-starts-at-buy-snowflake-and-c3-ai-rise-3/"
+  ],
+  [
+   "Snowflake, Motley Fool",
+   "https://www.fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales/"
+  ],
+  [
+   "Alibaba, Yahoo Finance",
+   "https://finance.yahoo.com/technology/ai/articles/alibaba-ai-cloud-revenue-jumped-141110692.html"
+  ],
+  [
+   "Pfizer, Benzinga",
+   "https://benzinga.com/personal-finance/management/26/12/64280281/pfizer-stock-dropped-nearly-5-as-2027-outlook-exposed-a-5-billion-patent-problem-heres-what-chatgpt-thinks"
+  ],
+  [
+   "Johnson & Johnson, Longbridge",
+   "https://longbridge.com/en/news/309259290"
+  ],
+  [
+   "AstraZeneca, Corfe Capital",
+   "https://1trueinvesting.substack.com/p/this-week-on-the-ftse-18-december"
+  ],
+  [
+   "Boeing and GE, 24/7 Wall St.",
+   "https://247wallst.com/investing/2026/12/14/boeing-slides-5-to-a-new-52-week-low-as-a-ge-engine-fix-raises-fresh-fears-of-another-777x-delay-leaving-shares-down-30-this-year/"
+  ],
+  [
+   "Oil, Admiral Markets",
+   "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
+  ],
+  [
+   "Nike results, Nike",
+   "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+  ],
+  [
+   "Walmart, MarketBeat",
+   "https://www.marketbeat.com/stocks/NASDAQ/WMT/"
+  ],
+  [
+   "Coca-Cola, MarketScreener",
+   "https://www.marketscreener.com/news/the-coca-cola-company-announces-appointment-of-howard-g-buffett-as-director-effective-december-9-ce7850dbdd89fe20"
+  ],
+  [
+   "Disney, CNBC",
+   "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html"
+  ],
+  [
+   "GM, CNBC",
+   "https://www.cnbc.com/quotes/GM"
+  ],
+  [
+   "Volkswagen, International Finance",
+   "https://internationalfinance.com/featured/volkswagen-strike-risk-rises-as-talks-over-job-cuts-and-factory-closures-fail/"
+  ],
+  [
+   "Bank of America, Defense World",
+   "https://www.defenseworld.net/2026/12/19/jpmorgan-chase-co-issues-pessimistic-forecast-for-bank-of-america-nysebac-stock-price.html"
+  ],
+  [
+   "LVMH, ad-hoc-news",
+   "https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-barclays-downgrades-luxury-leader-amid-2027-risks/70689197"
+  ],
+  [
+   "Ferrari rating, Daily Trade Alert",
+   "https://dailytradealert.com/2026/12/14/analyst-upgrades-and-downgrades-for-monday-12-14/"
+  ],
+  [
+   "Strategy, Trefis",
+   "https://www.trefis.com/stock/mstr/articles/635996/strategy-stock-at-54-who-gets-paid-before-you/2026-12-18"
+  ],
+  [
+   "GameStop, Latin Times",
+   "https://www.latintimes.com/gamestop-exits-bitcoin-files-600-million-share-sale-602642"
+  ],
+  [
+   "SpaceX flight",
+   "https://financefeeds.com/starship-launch-today-flight-16-time-double-catch-spacex-stock"
+  ],
+  [
+   "SpaceX share release",
+   "https://www.nacionale.com/en/articles/when-is-spacex-next-earnings-report-q4-2026-date-spcx-unlock-351-million-shares"
+  ],
+  [
+   "Anthropic share release, Benzinga",
+   "https://www.benzinga.com/markets/prediction-markets/26/12/64155248/anthropic-share-unlock-demand-test"
+  ],
+  [
+   "Allianz calendar",
+   "https://www.allianz.com/en/investor_relations/conferences-presentations/financial-calendar.html"
+  ],
+  [
+   "Siemens calendar",
+   "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/?active=e"
+  ],
+  [
+   "Santander calendar",
+   "https://www.santander.com/en/shareholders-and-investors/corporate-events"
+  ],
+  [
+   "Iberdrola calendar",
+   "https://www.marketscreener.com/news/iberdrola-s-a-other-relevant-information-2027-financial-calendar-other-relevant-information-ce7850dfde8cf32d"
+  ],
+  [
+   "LVMH calendar",
+   "https://www.lvmh.com/en/financial-calendar"
+  ]
+ ],
+ "names": {
+  "GE": "GE Aerospace",
+  "GM": "General Motors",
+  "AMZN": "Amazon",
+  "GOOG": "Alphabet",
+  "MSTR": "Strategy",
+  "RTX": "RTX",
+  "ZM": "Zoom",
+  "AIRF": "Air France-KLM",
+  "BA": "Boeing",
+  "BABA": "Alibaba",
+  "META": "Meta",
+  "ARM": "Arm",
+  "SNOW": "Snowflake",
+  "AZN": "AstraZeneca",
+  "BMW": "BMW",
+  "IBM": "IBM",
+  "INTC": "Intel",
+  "ADSGn": "Adidas",
+  "ALVG": "Allianz",
+  "SIEGn": "Siemens",
+  "AMD": "AMD",
+  "CSCO": "Cisco",
+  "PLTR": "Palantir",
+  "SAN": "Santander",
+  "ASML": "ASML",
+  "MBG": "Mercedes-Benz",
+  "BRK.B": "Berkshire Hathaway"
+ }
+}

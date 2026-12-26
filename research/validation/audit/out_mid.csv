@@ -1,0 +1,7 @@
+id,test,n,R,lo90,hi90,p0
+A1,stocks ranked 51-200 by volume,1515,0.0394,0.0005,0.0792,0.0485
+T1,stocks ranked 51-200 by volume,1260,0.0817,0.023,0.1414,0.0115
+T2,stocks ranked 51-200 by volume,986,0.0396,-0.0619,0.144,0.2662
+T3,stocks ranked 51-200 by volume,561,-0.0558,-0.1758,0.0655,0.7847
+T4,stocks ranked 51-200 by volume,950,0.0437,-0.025,0.1115,0.148
+T5,stocks ranked 51-200 by volume,552,-0.0436,-0.1206,0.0308,0.829

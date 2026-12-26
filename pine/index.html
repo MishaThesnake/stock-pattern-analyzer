@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smooth Leaders – Pine Script v6</title>
+<meta name="claude:search" content="A TradingView Pine Script v6 strategy for a swing-trading rule that buys stocks with a smooth six-month rise. The page shows the full script with a copy button and short notes on how to use it. Dark code-listing layout.">
+<style>
+body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#111418;color:#e6e8eb}
+main{max-width:980px;margin:auto;padding:20px}
+h1{font-size:20px;margin:0 0 6px} p,li{color:#b8bec6}
+button{background:#2962ff;color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:14px;cursor:pointer}
+pre{background:#0b0d10;border:1px solid #262b33;border-radius:8px;padding:14px;overflow:auto;font:12.5px/1.45 ui-monospace,Consolas,monospace;color:#d7dde4}
+</style></head><body><main>
+<h1>Smooth Leaders – Pine Script v6 (backtest only)</h1>
+<ul><li>In TradingView: open the Pine Editor, paste, click "Add to chart", then open the Strategy Tester.</li>
+<li>Use a daily chart of one US stock. Every number in the rules is an input under Settings.</li>
+<li>One chart at a time: it buys when smoothness is at or above the cutoff (1.95), where our test ranked 50 stocks. Results will differ from ours.</li>
+<li>No take-profit by design: exit at the open after 20 trading days, or the stop.</li></ul>
+<p><button id="c">Copy code</button> <span id="m"></span></p>
+<pre id="code">//@version=6
+// Smooth Leaders (Falcon Peak, team strategy T4) - backtest only. Single-chart version of a 50-stock ranking rule.
+// Entry: on the week&#x27;s first trading day, at a confirmed close, if smoothness &gt;= cutoff and the market is above its 200-day average. Fill at the next open.
+// Stop: 3 x ATR(20, simple average of true range) below the fill, fixed. No take-profit: exit at the open after 20 trading days.
+// Sizing: risk a fixed % of equity per trade.
+strategy(&quot;Smooth Leaders - Falcon Peak (backtest)&quot;, shorttitle = &quot;Smooth Leaders&quot;, overlay = true,
+     initial_capital = 100000, currency = currency.USD, pyramiding = 0,
+     commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2,
+     calc_on_every_tick = false, process_orders_on_close = false, max_boxes_count = 100)
+
+// ---------- Inputs ----------
+grpD = &quot;Test period&quot;
+startDate = input.time(timestamp(&quot;01 Jan 2005 00:00 +0000&quot;), &quot;Start date&quot;, group = grpD)
+endDate   = input.time(timestamp(&quot;31 Dec 2030 00:00 +0000&quot;), &quot;End date&quot;, group = grpD)
+
+grpE = &quot;Entry&quot;
+lookback   = input.int(126, &quot;Smoothness lookback (bars)&quot;, minval = 20, group = grpE)
+smoothMin  = input.float(1.95, &quot;Minimum smoothness (top-3 cutoff)&quot;, step = 0.05, group = grpE)
+weeklyOnly = input.bool(true, &quot;Check only on the week&#x27;s first trading day&quot;, group = grpE)
+useMkt     = input.bool(true, &quot;Market filter on&quot;, group = grpE)
+mktSym     = input.symbol(&quot;SP:SPX&quot;, &quot;Market symbol&quot;, group = grpE)
+mktLen     = input.int(200, &quot;Market average length&quot;, minval = 10, group = grpE)
+
+grpX = &quot;Stop and exit&quot;
+atrLen   = input.int(20, &quot;ATR length&quot;, minval = 1, group = grpX)
+atrMult  = input.float(3.0, &quot;Stop distance (ATR x)&quot;, minval = 0.1, step = 0.1, group = grpX)
+holdDays = input.int(20, &quot;Exit after (trading days)&quot;, minval = 1, group = grpX)
+
+grpR = &quot;Sizing&quot;
+riskPct = input.float(1.0, &quot;Risk per trade (% of equity)&quot;, minval = 0.05, maxval = 10.0, step = 0.05, group = grpR)
+
+grpF = &quot;Chart footprints&quot;
+showFP = input.bool(true, &quot;Show selling / buying footprints&quot;, group = grpF)
+fpVol  = input.float(1.5, &quot;Volume multiple of 50-day average&quot;, minval = 1.0, step = 0.1, group = grpF)
+fpWick = input.float(0.4, &quot;Close in outer part of range&quot;, minval = 0.1, maxval = 0.5, step = 0.05, group = grpF)
+fpMove = input.float(2.0, &quot;Or open-to-close move (%)&quot;, minval = 0.1, step = 0.5, group = grpF)
+fpLook = input.int(250, &quot;Keep zones for (bars)&quot;, minval = 20, group = grpF)
+
+// ---------- Calculations (all from confirmed data) ----------
+inWindow = time &gt;= startDate and time &lt;= endDate
+
+dayRet = close / close[1] - 1
+sixRet = close / close[lookback] - 1
+sd     = ta.stdev(dayRet, lookback)
+smooth = sd &gt; 0 ? sixRet / (sd * math.sqrt(lookback)) : na
+
+atrV = ta.sma(ta.tr(true), atrLen)
+
+// Same timeframe, no lookahead: the market value on each bar is that bar&#x27;s own close.
+mktClose = request.security(mktSym, timeframe.period, close, lookahead = barmerge.lookahead_off)
+mktMA    = request.security(mktSym, timeframe.period, ta.sma(close, mktLen), lookahead = barmerge.lookahead_off)
+mktOk    = not useMkt or (mktClose &gt; mktMA)
+
+newWeek  = timeframe.change(&quot;W&quot;)
+stopDist = math.max(atrMult * atrV, 0.005 * close)
+inPos    = strategy.position_size &gt; 0
+
+setup = barstate.isconfirmed and inWindow and not inPos and (not weeklyOnly or newWeek)
+     and smooth &gt; 0 and smooth &gt;= smoothMin and mktOk and atrMult * atrV &lt; 0.5 * close
+
+// ---------- Orders ----------
+var float sigStop = na
+if setup
+    qty = math.floor(strategy.equity * riskPct / 100 / stopDist)
+    if qty &gt; 0
+        sigStop := stopDist
+        strategy.entry(&quot;Long&quot;, strategy.long, qty = qty)
+        // Stop measured from the actual fill price (next open), as in our engine.
+        strategy.exit(&quot;Stop&quot;, &quot;Long&quot;, loss = stopDist / syminfo.mintick, comment_loss = &quot;Stop&quot;)
+
+barsIn  = inPos ? bar_index - strategy.opentrades.entry_bar_index(strategy.opentrades - 1) : na
+timeOut = inPos and barstate.isconfirmed and barsIn &gt;= holdDays - 1
+if timeOut
+    strategy.close(&quot;Long&quot;, comment = &quot;Time exit&quot;)
+if inPos and not inWindow
+    strategy.close(&quot;Long&quot;, comment = &quot;End of test period&quot;)
+
+// ---------- Plots ----------
+entryPx = inPos ? strategy.position_avg_price : na
+stopPx  = inPos ? strategy.position_avg_price - sigStop : na
+plot(entryPx, &quot;Entry price&quot;, color = color.gray, style = plot.style_linebr)
+plot(stopPx, &quot;Stop-loss&quot;, color = color.red, style = plot.style_linebr, linewidth = 2)
+plot(ta.sma(close, 50), &quot;50-day average&quot;, color = color.new(color.blue, 40))
+plotshape(setup, &quot;Buy signal&quot;, shape.triangleup, location.belowbar, color.green, size = size.small, text = &quot;Buy&quot;)
+plotshape(timeOut, &quot;Time exit (no take-profit)&quot;, shape.xcross, location.abovebar, color.orange, size = size.tiny, text = &quot;Exit&quot;)
+bgcolor(useMkt and not mktOk ? color.new(color.red, 92) : na, title = &quot;Market below its average&quot;)
+
+var table info = table.new(position.top_right, 2, 4, bgcolor = color.new(color.black, 75), border_width = 1)
+if barstate.islast
+    table.cell(info, 0, 0, &quot;Smoothness&quot;, text_color = color.white)
+    table.cell(info, 1, 0, str.tostring(smooth, &quot;#.##&quot;) + &quot; (need &quot; + str.tostring(smoothMin, &quot;#.##&quot;) + &quot;)&quot;, text_color = color.white)
+    table.cell(info, 0, 1, &quot;Market filter&quot;, text_color = color.white)
+    table.cell(info, 1, 1, mktOk ? &quot;OK&quot; : &quot;Blocked&quot;, text_color = mktOk ? color.lime : color.red)
+    table.cell(info, 0, 2, &quot;Stop distance&quot;, text_color = color.white)
+    table.cell(info, 1, 2, str.tostring(stopDist, format.mintick), text_color = color.white)
+    table.cell(info, 0, 3, &quot;Take-profit&quot;, text_color = color.white)
+    table.cell(info, 1, 3, &quot;None: exit after &quot; + str.tostring(holdDays) + &quot; days&quot;, text_color = color.white)
+
+// ---------- Chart footprints (where heavy volume met a reversal; not who traded) ----------
+var array&lt;box&gt; sellZ = array.new&lt;box&gt;()
+var array&lt;box&gt; buyZ  = array.new&lt;box&gt;()
+avgVol = ta.sma(volume, 50)[1]
+rng    = high - low
+pos    = rng &gt; 0 ? (close - low) / rng : 0.5
+heavy  = avgVol &gt; 0 and volume &gt;= fpVol * avgVol and rng &gt; 0
+isSell = heavy and (pos &lt;= fpWick or close &lt;= open * (1 - fpMove / 100))
+isBuy  = heavy and not isSell and (pos &gt;= 1 - fpWick or close &gt;= open * (1 + fpMove / 100))
+
+if showFP and barstate.isconfirmed
+    if array.size(sellZ) &gt; 0
+        for i = array.size(sellZ) - 1 to 0
+            b = array.get(sellZ, i)
+            if close &gt; box.get_top(b) or bar_index - box.get_left(b) &gt; fpLook
+                box.delete(b)
+                array.remove(sellZ, i)
+    if array.size(buyZ) &gt; 0
+        for i = array.size(buyZ) - 1 to 0
+            b = array.get(buyZ, i)
+            if close &lt; box.get_bottom(b) or bar_index - box.get_left(b) &gt; fpLook
+                box.delete(b)
+                array.remove(buyZ, i)
+    if isSell
+        array.push(sellZ, box.new(bar_index, high, bar_index + 1, math.max(open, close), border_color = color.new(color.red, 50), bgcolor = color.new(color.red, 85), extend = extend.right))
+    if isBuy
+        array.push(buyZ, box.new(bar_index, math.min(open, close), bar_index + 1, low, border_color = color.new(color.green, 50), bgcolor = color.new(color.green, 85), extend = extend.right))
+</pre>
+<script>document.getElementById('c').onclick=async()=>{await navigator.clipboard.writeText(document.getElementById('code').textContent);document.getElementById('m').textContent='Copied';};</script>
+</main></body></html>
